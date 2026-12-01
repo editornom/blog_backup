@@ -1,6 +1,6 @@
 {
   "blogId": "haionnet2020",
-  "updatedAt": "2026-11-24T04:19:23.167Z",
+  "updatedAt": "2026-12-01T08:59:04.703Z",
   "posts": [
     {
       "blogId": "haionnet2020",
@@ -3880,6 +3880,28 @@
       "status": "live",
       "firstSeenAt": "2026-11-24T04:19:23.167Z",
       "updatedAt": "2026-11-24T04:19:23.167Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haionnet2020",
+      "logNo": "224499228343",
+      "title": "갤럭시 S27 출시일 언제? 예상 가격과 스펙 달라지는 기능 총정리",
+      "excerpt": "삼성전자의 차세대 플래그십 스마트폰 갤럭시 S27 시리즈는 공식 발표 전이지만, 최근 포착된 주요 인증 내역과 업계 유출 정보를 통해 윤곽이 뚜렷해지고 있습니다. 표 없이 한눈에 읽기 쉽도록 예상 출시일과 가격, 그리고 전작 대비 달라지는 핵심 변화를 정리해 드립니다. 예상 출시일 및 4종 라인업 개편 갤럭시 S27 시리즈는 2027년 1월 말에서 2월 사이 갤럭시 언팩 행사를 통해 공개된 뒤, 약 2주 후인 2월 중순~3월 초 정식 출시될 전망입니다. 전작인 갤럭시 S26보다 이른 시점에 글로벌 인증 절차를 밟고 있어 1월 조기 공개 가능성도 높게 점쳐집니다. 가장 눈에 띄는 변화는 기존 3종 체제에서 신규 프로(Pro) 모델이 합류한 4종 라",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjExMzBfMjc2/MDAxNzk1OTkzNzIwMTcz.fIKOccHsHyh2xsV0je5axMnnKS52btfatQaWAM2iH9gg.KBMwC3iIVHTb3U3wcbyUovyy66_5EmEoVsP-FME3DFMg.JPEG/900_photo-1772182092777-6b1bf0a362fe.jpg?type=w966",
+      "category": "★일상 꿀팁",
+      "tags": [
+        "갤럭시",
+        "갤럭시s27",
+        "갤럭시s27출시일",
+        "갤럭시s27울트라",
+        "갤럭시s27스펙",
+        "갤럭시s27사전예약"
+      ],
+      "publishedAt": "2026-11-30T22:57:33.000Z",
+      "sourceUrl": "https://blog.naver.com/haionnet2020/224499228343",
+      "status": "live",
+      "firstSeenAt": "2026-12-01T08:59:04.703Z",
+      "updatedAt": "2026-12-01T08:59:04.703Z",
       "removedAt": null
     }
   ]

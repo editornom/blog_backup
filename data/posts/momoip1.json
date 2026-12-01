@@ -1,6 +1,6 @@
 {
   "blogId": "momoip1",
-  "updatedAt": "2026-11-28T02:01:48.424Z",
+  "updatedAt": "2026-12-01T08:59:05.272Z",
   "posts": [
     {
       "blogId": "momoip1",
@@ -3867,6 +3867,31 @@
       "status": "live",
       "firstSeenAt": "2026-11-28T02:01:48.424Z",
       "updatedAt": "2026-11-28T02:01:48.424Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "momoip1",
+      "logNo": "224499416250",
+      "title": "GTA6 PC 출시일 언제? 예상 출시 시기와 시스템 사양은?",
+      "excerpt": "지난 11월 19일 GTA6가 정식 출시되면서 게임에 대한 관심이 더욱 뜨거워지고 있습니다. 다만 아직 콘솔 중심으로 서비스되고 있어 컴퓨터로 즐기려는 분들은 조금 더 기다려야 할 것으로 보이는데요. 오늘은 현재까지 공개된 정보를 바탕으로 예상 출시 시기와 시스템 사양에 대해 정리해 보겠습니다. 2027년에는 컴퓨터로 즐길 수 있을까? 2026년 12월 1일 기준, 락스타 게임즈가 공식적으로 발표한 GTA6 지원 플랫폼은 다음과 같습니다. 아직 GTA6 PC 출시일은 공식적으로 발표되지 않았는데요. 대략적인 시기를 가늠해 보기 위해 이전 작품들의 출시 일정을 살펴봤습니다. 이처럼 락스타 게임즈는 콘솔에서 먼저 게임을 선보인 뒤 컴퓨터 버",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMDFfNDcg/MDAxNzk2MDg4NjE1Mzk0.L6uNKTnxYZ0VWTx3E1DsxolQrSQkSWqy3eMoJwCdMhUg.aZ89lxFkQgsP_x7oF4jW2QaJ5TgGPE7DzfRFVxH6DJgg.PNG/20261201_094253.png?type=w966",
+      "category": "IT이슈",
+      "tags": [
+        "GTA6",
+        "GTA6PC",
+        "GTA6출시일",
+        "GTA6사양",
+        "GTA6권장사양",
+        "GTA6그래픽카드",
+        "락스타게임즈",
+        "PC게임",
+        "오픈월드게임"
+      ],
+      "publishedAt": "2026-12-01T01:41:41.000Z",
+      "sourceUrl": "https://blog.naver.com/momoip1/224499416250",
+      "status": "live",
+      "firstSeenAt": "2026-12-01T08:59:05.272Z",
+      "updatedAt": "2026-12-01T08:59:05.272Z",
       "removedAt": null
     }
   ]

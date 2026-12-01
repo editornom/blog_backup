@@ -1,6 +1,6 @@
 {
   "blogId": "haion_yell",
-  "updatedAt": "2026-11-28T02:01:47.428Z",
+  "updatedAt": "2026-12-01T08:59:04.406Z",
   "posts": [
     {
       "blogId": "haion_yell",
@@ -3982,6 +3982,29 @@
       "status": "live",
       "firstSeenAt": "2026-11-28T02:01:47.428Z",
       "updatedAt": "2026-11-28T02:01:47.428Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haion_yell",
+      "logNo": "224498702334",
+      "title": "중국 여행 필수 알리페이 카드등록 및 결제 방법 총정리",
+      "excerpt": "중국 여행을 준비하고 있다면 출국 전 미리 해두면 좋은 준비 중 하나가 바로 알리페이(Alipay) 설치와 카드 등록입니다. 중국은 현금보다 모바일 간편결제가 일상화된 국가로, 식당이나 카페는 물론 편의점, 쇼핑몰, 택시 등 다양한 곳에서 QR코드 결제를 이용하는데요. 중국 현지 은행 계좌가 없어도 한국에서 발급받은 해외 결제 가능 신용카드나 체크카드를 연결해 사용할 수 있어 여행객과 출장자에게도 유용합니다. 오늘은 중국 여행 전 알아두면 좋은 알리페이 카드등록 방법부터 현지 결제 방법, 수수료와 결제 오류 해결 방법까지 정리해 보겠습니다. 중국 여행 필수 앱 알리페이란? 알리페이는 중국에서 널리 사용되는 모바일 간편결제",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjExMzBfMzUg/MDAxNzk2MDM2ODAyMjMw.PnUm8lSeoYWLkFfRnuhFqgfu8N8JjKQWpIp5WeELQXYg.s67rJbdFZJehw5YgACh1jSUSv0V00ld7D_R2EoVptUAg.JPEG/hyunwon-jang-njUBfL1Oc3Y-unsplash.jpg?type=w966",
+      "category": "해외핫이슈",
+      "tags": [
+        "중국여행",
+        "중국",
+        "중국알리페이",
+        "알리페이",
+        "알리페이카드등록",
+        "알리페이사용법",
+        "해외여행"
+      ],
+      "publishedAt": "2026-12-01T00:10:00.000Z",
+      "sourceUrl": "https://blog.naver.com/haion_yell/224498702334",
+      "status": "live",
+      "firstSeenAt": "2026-12-01T08:59:04.406Z",
+      "updatedAt": "2026-12-01T08:59:04.406Z",
       "removedAt": null
     }
   ]

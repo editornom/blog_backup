@@ -1,6 +1,6 @@
 {
   "blogId": "parkbeom",
-  "updatedAt": "2026-11-28T02:01:48.107Z",
+  "updatedAt": "2026-12-01T08:59:04.996Z",
   "posts": [
     {
       "blogId": "parkbeom",
@@ -3944,6 +3944,33 @@
       "status": "live",
       "firstSeenAt": "2026-11-28T02:01:48.107Z",
       "updatedAt": "2026-11-28T02:01:48.107Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "parkbeom",
+      "logNo": "224499018677",
+      "title": "숏폼2배속 시청 영화관에서 2시간 못버틴다면? 팝콘브레인이란?",
+      "excerpt": "유튜브 영상은 2배속으로 보고, 드라마도 조금만 전개가 느리면 건너뛰게 되고, 영화관에서 두 시간 동안 한 화면만 보는 일이 유난히 답답하게 느껴지지는 않나요? 짧고 빠른 콘텐츠가 일상이 되면서 최근 다시 주목받는 표현이 있습니다. 바로 팝콘브레인이란 무엇인지에 대한 이야기인데요. 팝콘브레인은 의학적인 질환명이나 공식 진단명이 아닙니다. 디지털 자극에 익숙해진 나머지 느리고 단조로운 활동에서는 집중을 유지하기 어려워지는 상태를 비유적으로 표현한 말에 가깝습니다. 오늘은 숏폼과 배속 시청이 익숙해진 요즘, 팝콘브레인이 어떤 의미인지와 실제 연구에서 확인된 내용을 살펴보겠습니다. 1. 팝콘브레인이란 무엇일까? 팝",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMDFfMjk2/MDAxNzk2MDUzNTkxMDAy.A5VJgAo5cb7C8KosOLYMNLhNKGL_6O5_Lt5Bx50kGscg.7fsRec_VFQbcajePUA321ypE7UGL2haoK72NVi6JYK0g.JPEG/mahdi-chaghari-DB341xs51BU-unsplash.jpg?type=w966",
+      "category": "마케팅관련핫이슈",
+      "tags": [
+        "팝콘브레인이란",
+        "팝콘브레인증상",
+        "숏폼중독",
+        "집중력저하",
+        "도파민중독",
+        "영상2배속",
+        "디지털디톡스",
+        "스마트폰중독",
+        "미디어멀티태스킹",
+        "주의력저하",
+        "숏폼끊기"
+      ],
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "sourceUrl": "https://blog.naver.com/parkbeom/224499018677",
+      "status": "live",
+      "firstSeenAt": "2026-12-01T08:59:04.996Z",
+      "updatedAt": "2026-12-01T08:59:04.996Z",
       "removedAt": null
     }
   ]

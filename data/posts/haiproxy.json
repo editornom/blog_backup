@@ -1,6 +1,6 @@
 {
   "blogId": "haiproxy",
-  "updatedAt": "2026-11-28T02:01:48.748Z",
+  "updatedAt": "2026-12-01T08:59:05.554Z",
   "posts": [
     {
       "blogId": "haiproxy",
@@ -4369,6 +4369,31 @@
       "status": "live",
       "firstSeenAt": "2026-11-28T02:01:48.748Z",
       "updatedAt": "2026-11-28T02:01:48.748Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haiproxy",
+      "logNo": "224499226548",
+      "title": "2026난방비 지원금 신청방법! 에너지바우처 대상부터 신청기간까지",
+      "excerpt": "겨울철 한파와 함께 치솟는 난방비 걱정을 덜어주는 정부 대표 복지 제도인 2026년도 에너지바우처의 핵심 내용을 정리했습니다. 2026년 12월 31일 신청 마감을 앞두고, 지원 대상부터 금액, 신청 방법, 올해 달라진 혜택까지 한눈에 확인해 보세요. 지원 대상 (소득 기준 + 세대원 특성 기준) 에너지바우처는 소득 기준과 세대원 특성 기준 두 가지를 모두 충족하는 세대에 지원됩니다. • 소득 기준: 「국민기초생활 보장법」에 따른 생계·의료·주거·교육급여 수급자 • 세대원 특성 기준: 수급자 본인 또는 세대원 중 아래 항목에 하나라도 해당 • 노인: 1961년 12월 31일 이전 출생자 (만 65세 이상) • 영유아: 2019년 1월 1일 이후 출생한",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjExMzBfMTMy/MDAxNzk1OTk0NjA2OTQ0.B8D896wrtUxmfrR8l-bumZo2PDYbIZcXmNTiBda8i-Yg.wkReC_08LlG5m9WOmSQG1Pde0orRN_8yCqAmydDmYskg.JPEG/900_photo-1579621970795-87facc2f976d.jpg?type=w966",
+      "category": "★일상 TIP",
+      "tags": [
+        "겨울난방비지원금",
+        "난방비지원",
+        "2026난방지원금",
+        "에너지바우처",
+        "에너지바우처신청",
+        "2026에너지바우처",
+        "2026난방비지원",
+        "2026에너지바우처대상",
+        "난방비지원금신청"
+      ],
+      "publishedAt": "2026-11-30T22:55:20.000Z",
+      "sourceUrl": "https://blog.naver.com/haiproxy/224499226548",
+      "status": "live",
+      "firstSeenAt": "2026-12-01T08:59:05.554Z",
+      "updatedAt": "2026-12-01T08:59:05.554Z",
       "removedAt": null
     }
   ]
