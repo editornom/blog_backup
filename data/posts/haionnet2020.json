@@ -1,6 +1,6 @@
 {
   "blogId": "haionnet2020",
-  "updatedAt": "2026-12-01T08:59:04.703Z",
+  "updatedAt": "2026-12-02T15:40:29.544Z",
   "posts": [
     {
       "blogId": "haionnet2020",
@@ -3902,6 +3902,30 @@
       "status": "live",
       "firstSeenAt": "2026-12-01T08:59:04.703Z",
       "updatedAt": "2026-12-01T08:59:04.703Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haionnet2020",
+      "logNo": "224501159795",
+      "title": "모바일 신분증 발급 방법 스마트폰으로 간편 등록하고 사용하기",
+      "excerpt": "지갑 없이 스마트폰 하나만으로 신원을 증명할 수 있는 모바일 신분증이 일상의 필수품으로 자리 잡았습니다. 실물 주민등록증이나 운전면허증과 동일한 법적 효력을 지녀 관공서, 은행, 병원, 공항, 편의점 등 온·오프라인 어디서나 편리하게 사용할 수 있습니다. 스마트폰으로 간편하게 등록하고 활용하는 방법을 핵심만 정리했습니다. 공식 모바일 신분증(주민등록증·운전면허증) 발급 방법 행정안전부가 운영하는 '대한민국 모바일 신분증' 앱을 이용하면 법적 효력이 완벽히 보장되는 공식 신분증을 발급받을 수 있습니다. 발급 방식은 크게 두 가지로 나뉩니다. • IC 신분증 태그 방식 (비대면 등록 가능): IC 칩이 내장된 실물",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMDFfNCAg/MDAxNzk2MTM1MDU4MDc1.bXSCYPSn9kS46shPGzSf7NY9iIg_o-T8g-RhxMBvH7sg.2lEhsEJOQu90DmCH3pEbbHiOS8q0VL5jv41RxkPa03og.JPEG/900_photo-1667453466805-75bbf36e8707.jpg?type=w966",
+      "category": "★일상 꿀팁",
+      "tags": [
+        "모바일신분증",
+        "모바일신분증발급",
+        "모바일신분증발급방법",
+        "모바일신분증스마트폰",
+        "스마트폰신분증",
+        "스마트폰신분증발급방법",
+        "모바일주민등록증",
+        "모바일주민등록증발급"
+      ],
+      "publishedAt": "2026-12-02T04:30:39.000Z",
+      "sourceUrl": "https://blog.naver.com/haionnet2020/224501159795",
+      "status": "live",
+      "firstSeenAt": "2026-12-02T15:40:29.544Z",
+      "updatedAt": "2026-12-02T15:40:29.544Z",
       "removedAt": null
     }
   ]
