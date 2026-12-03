@@ -1,6 +1,6 @@
 {
   "blogId": "parkbeom",
-  "updatedAt": "2026-12-01T08:59:04.996Z",
+  "updatedAt": "2026-12-03T20:12:54.950Z",
   "posts": [
     {
       "blogId": "parkbeom",
@@ -3971,6 +3971,33 @@
       "status": "live",
       "firstSeenAt": "2026-12-01T08:59:04.996Z",
       "updatedAt": "2026-12-01T08:59:04.996Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "parkbeom",
+      "logNo": "224501944192",
+      "title": "카톡 알림 안뜸 해결 방법! 아이폰·갤럭시 알림 설정 확인하기",
+      "excerpt": "분명 메시지가 왔는데 화면에 알림이 뜨지 않거나, 카카오톡을 직접 실행한 뒤에야 새 메시지를 발견한 경험이 있으신가요? 스마트폰을 사용하다 보면 누구나 한 번쯤 겪을 수 있는 문제가 카톡알림 안뜸 현상입니다. 최신 IT 뉴스처럼 시간이 지나면 정보 가치가 빠르게 떨어지는 내용과 달리, 카카오톡 알림 문제는 스마트폰을 사용하는 동안 반복해서 생길 수 있어 해결 방법을 알아두면 꽤 유용한데요. 단순한 오류처럼 보여도 실제로는 카카오톡 앱 자체 설정부터 아이폰·갤럭시의 알림 권한, 집중 모드와 절전 기능까지 여러 설정이 영향을 줄 수 있습니다. 오늘은 카카오톡 알림 안옴 문제가 발생했을 때 확인해야 할 항목을 순서대로 알",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMDNfODAg/MDAxNzk2MjI0Mzc5MzYw.lYWBt8i-WcZIKrpNMcRJ2pKuAyhxfEICY6uez1oA7R4g.fEkPusdDNpJR_5CcUMlTc7ACtGWpGXX3bhDIiTk5gGYg.JPEG/georgiy-lyamin-PfItlvrPX2U-unsplash.jpg?type=w966",
+      "category": "일상",
+      "tags": [
+        "카톡알림안뜸",
+        "카카오톡알림안옴",
+        "카톡알림설정",
+        "아이폰카톡알림",
+        "갤럭시카톡알림",
+        "카톡알림소리",
+        "카톡알림진동",
+        "카톡알림늦게옴",
+        "카톡채팅방알림",
+        "아이폰집중모드",
+        "갤럭시방해금지모드"
+      ],
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "sourceUrl": "https://blog.naver.com/parkbeom/224501944192",
+      "status": "live",
+      "firstSeenAt": "2026-12-03T20:12:54.950Z",
+      "updatedAt": "2026-12-03T20:12:54.950Z",
       "removedAt": null
     }
   ]

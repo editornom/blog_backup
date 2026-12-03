@@ -1,6 +1,6 @@
 {
   "blogId": "haiproxy",
-  "updatedAt": "2026-12-01T08:59:05.554Z",
+  "updatedAt": "2026-12-03T20:12:55.602Z",
   "posts": [
     {
       "blogId": "haiproxy",
@@ -4394,6 +4394,29 @@
       "status": "live",
       "firstSeenAt": "2026-12-01T08:59:05.554Z",
       "updatedAt": "2026-12-01T08:59:05.554Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haiproxy",
+      "logNo": "224502172565",
+      "title": "아이폰 초기화 방법 중고 판매 전 개인정보 안전하게 삭제하려면?",
+      "excerpt": "아이폰을 중고로 판매하기 전에는 단순 공장 초기화뿐만 아니라 계정 연동 해제, 기기 등록 삭제, 그리고 복구 불가능한 데이터 파기 과정을 순서대로 진행해야 개인정보 유출을 완벽하게 막을 수 있습니다. 초기화 이후에는 기기 내부의 모든 사진, 연락처, 인증서, 앱 데이터가 영구적으로 삭제되므로 작업 전 iCloud 백업이나 PC(Finder 또는 iTunes)를 통한 전체 백업을 먼저 완료하시기 바랍니다. 1단계: 금융 앱 및 인증서 개별 해제 공장 초기화를 진행하면 앱 데이터도 함께 지워지지만, 일부 은행 앱이나 모바일 신분증, 간편결제 서비스는 기기 고유 식별값을 서버에 남겨두는 경우가 있습니다. • 금융 및 간편결제: 주거래 은행 앱,",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMDNfMTkx/MDAxNzk2MjUyOTQyNjY3.WZcscyt4mUeANO-GvQtIv5fb39xGJyu6w6aSO0r5sawg.U5XDQEPWTzsWlUD2iKXN4FqdcqUggY-QUvP7yg62d8Qg.JPEG/900_photo-1766503206581-6824e98f49de.jpg?type=w966",
+      "category": "★일상 TIP",
+      "tags": [
+        "아이폰초기화방법",
+        "아이폰초기화",
+        "아이폰초기화설정",
+        "아이폰중고거래",
+        "아이폰공장초기화",
+        "아이폰개인정보초기화",
+        "아이폰초기화하기"
+      ],
+      "publishedAt": "2026-12-02T23:10:29.000Z",
+      "sourceUrl": "https://blog.naver.com/haiproxy/224502172565",
+      "status": "live",
+      "firstSeenAt": "2026-12-03T20:12:55.602Z",
+      "updatedAt": "2026-12-03T20:12:55.602Z",
       "removedAt": null
     }
   ]

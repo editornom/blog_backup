@@ -1,6 +1,6 @@
 {
   "blogId": "haion_yell",
-  "updatedAt": "2026-12-01T08:59:04.406Z",
+  "updatedAt": "2026-12-03T20:12:54.262Z",
   "posts": [
     {
       "blogId": "haion_yell",
@@ -4005,6 +4005,29 @@
       "status": "live",
       "firstSeenAt": "2026-12-01T08:59:04.406Z",
       "updatedAt": "2026-12-01T08:59:04.406Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haion_yell",
+      "logNo": "224502366040",
+      "title": "유튜브 프리미엄 해외에서도 이용할 수 있을까? 이용 시 주의사항",
+      "excerpt": "해외여행을 떠나면 비행기 안이나 이동 시간에 유튜브를 시청하는 경우가 많습니다. 특히 광고 없이 영상을 볼 수 있고 오프라인 저장까지 가능한 유튜브 프리미엄을 이용하고 있다면 해외에서도 동일하게 사용할 수 있는지 궁금하실 텐데요. 유튜브 프리미엄은 해외에서도 대부분 이용할 수 있지만, 방문 국가와 체류 기간에 따라 일부 기능이나 이용 조건이 달라질 수 있습니다. 여행 전 알아두면 좋은 국가별 이용 방법과 주의사항을 정리해 보겠습니다. 1) 유튜브 프리미엄 해외에서도 이용할 수 있을까? 국가별 이용 주의사항 한국에서 정상적으로 가입한 유튜브 프리미엄은 해외에서도 사용할 수 있습니다. 일본, 베트남, 태국, 유럽 등 멤",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMDNfMjcg/MDAxNzk2MjYzMTIxMDE2.q08uRtn2rnLNaeH12qjQITgHlgUfUpFbGiobVaVSOQYg._U1PYwWaRFxOTTiSECndAHK5ix6aPpZR7YcG7n_Z2aQg.JPEG/souvik-banerjee-8dOk8JVESxY-unsplash.jpg?type=w966",
+      "category": "해외핫이슈",
+      "tags": [
+        "유튜브",
+        "유튜브프리미엄",
+        "유튜브영상",
+        "유튜브시청",
+        "유튜브프리미엄해외",
+        "유튜브프리미엄저장",
+        "유튜브프리미엄저장영상보는법"
+      ],
+      "publishedAt": "2026-12-03T01:59:49.000Z",
+      "sourceUrl": "https://blog.naver.com/haion_yell/224502366040",
+      "status": "live",
+      "firstSeenAt": "2026-12-03T20:12:54.262Z",
+      "updatedAt": "2026-12-03T20:12:54.262Z",
       "removedAt": null
     }
   ]
