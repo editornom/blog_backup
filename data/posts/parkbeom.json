@@ -1,6 +1,6 @@
 {
   "blogId": "parkbeom",
-  "updatedAt": "2026-12-03T20:12:54.950Z",
+  "updatedAt": "2026-12-08T06:28:22.923Z",
   "posts": [
     {
       "blogId": "parkbeom",
@@ -3998,6 +3998,32 @@
       "status": "live",
       "firstSeenAt": "2026-12-03T20:12:54.950Z",
       "updatedAt": "2026-12-03T20:12:54.950Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "parkbeom",
+      "logNo": "224508065951",
+      "title": "삼성 젠틀몬스터 AI 안경 출시일 가격과 주요 기능 총정리",
+      "excerpt": "스마트워치와 무선 이어폰에 이어 이제는 안경도 AI 기기로 진화하고 있습니다. 삼성전자가 구글, 젠틀몬스터와 손잡고 일상에서 자연스럽게 착용할 수 있는 인텔리전트 아이웨어를 선보였는데요. 흔히 삼성 AI 안경이라고 불리는 이번 제품은 스마트폰을 꺼내지 않고도 주변 정보를 확인하고, 번역하고, 사진을 촬영하거나 메시지에 답할 수 있다는 점이 특징입니다. 공식 공개된 내용을 기준으로 출시일과 가격, 주요 기능까지 정리해보겠습니다. 1. 삼성·구글·젠틀몬스터가 함께 만든 AI 안경 정식 명칭은 삼성전자의 ‘인텔리전트 아이웨어(Intelligent Eyewear)’입니다. 삼성전자의 하드웨어 기술과 구글의 Gemini AI, 젠틀몬스터의 디자인",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMDhfOTAg/MDAxNzk2NjgxMjc1MDk4.e4t6xTCwwh9sAZRw27ucKDTEIO6pT27zQ0-WQn9vjfsg.8ZO7PLwP35JYzSQKfmWpPxKVa7H3w14LvUNo85YiV-Mg.JPEG/AI%BE%C8%B0%E64.jpg?type=w966",
+      "category": "일상",
+      "tags": [
+        "삼성AI안경",
+        "젠틀몬스터스마트안경",
+        "삼성인텔리전트아이웨어",
+        "구글제미나이안경",
+        "AI스마트안경",
+        "스마트글라스",
+        "삼성AI안경가격",
+        "삼성AI안경출시일",
+        "실시간번역안경",
+        "웨어러블AI"
+      ],
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "sourceUrl": "https://blog.naver.com/parkbeom/224508065951",
+      "status": "live",
+      "firstSeenAt": "2026-12-08T06:28:22.923Z",
+      "updatedAt": "2026-12-08T06:28:22.923Z",
       "removedAt": null
     }
   ]

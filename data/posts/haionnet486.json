@@ -1,6 +1,6 @@
 {
   "blogId": "haionnet486",
-  "updatedAt": "2026-12-05T01:52:54.227Z",
+  "updatedAt": "2026-12-08T06:28:21.377Z",
   "posts": [
     {
       "blogId": "haionnet486",
@@ -4041,6 +4041,40 @@
       "status": "live",
       "firstSeenAt": "2026-12-05T01:52:54.227Z",
       "updatedAt": "2026-12-05T01:52:54.227Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haionnet486",
+      "logNo": "224506893619",
+      "title": "챗GPT 개인정보는 안전할까? 데이터 학습 차단 방법까지",
+      "excerpt": "챗 GPT에 입력한 개인정보는 계정의 데이터 설정에 따라 AI모델 개선에 활용될 수 있습니다. 데이터 학습 차단 기능을 통해 새로운 대화가 모델 학습에 사용되지 않도록 설정할 수 있지만, 입력한 정보의 저장까지 차단되는 것은 아닌데요. 최근 문서 작성부터 업무 자료 분석, 일상적인 고민 상담까지 다양한 분야에서 챗GPT를 활용하는 분들이 늘어나면서 개인정보 보호의 중요성도 커지고 있습니다. 오늘은 챗GPT에 입력한 정보가 어떻게 활용되는지 알아보고, 데이터 학습 차단 방법부터 임시채팅 사용법, 안전한 AI 이용을 위한 주의사항까지 함께 살펴보겠습니다. 챗GPT에 입력한 개인정보는 어떻게 활용될까요? 챗GPT에 질문하거나 문",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMDdfMjIx/MDAxNzk2NjAzNTU4MjAw.schnomAzfRoiSQLoIViubtsxXZ0DFdkdPaFMPAyBh-kg.I4e7CDBnMkqpawi5w_WzbbzqStw3rG1HYsfHaeqxSjUg.PNG/%C3%AAGPT_%B0%B3%C0%CE%C1%A4%BA%B8_%BA%B8%C8%A3%BF%CD_%C7%D0%BD%C0_%C2%F7%B4%DC.png?type=w966",
+      "category": "일상",
+      "tags": [
+        "챗GPT개인정보",
+        "챗GPT데이터학습",
+        "챗GPT학습차단",
+        "챗GPT임시채팅",
+        "챗GPT개인정보보호",
+        "챗GPT설정",
+        "챗GPT사용법",
+        "챗GPT보안",
+        "AI개인정보",
+        "개인정보보호",
+        "개인정보유출",
+        "기업정보보안",
+        "UTM보안",
+        "하이온넷",
+        "챗지피티개인정보",
+        "챗지피티학습차단",
+        "챗지피티임시채팅",
+        "챗지피티개인정보보호"
+      ],
+      "publishedAt": "2026-12-07T01:31:40.000Z",
+      "sourceUrl": "https://blog.naver.com/haionnet486/224506893619",
+      "status": "live",
+      "firstSeenAt": "2026-12-08T06:28:21.377Z",
+      "updatedAt": "2026-12-08T06:28:21.377Z",
       "removedAt": null
     }
   ]

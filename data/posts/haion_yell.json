@@ -1,6 +1,6 @@
 {
   "blogId": "haion_yell",
-  "updatedAt": "2026-12-03T20:12:54.262Z",
+  "updatedAt": "2026-12-08T06:28:22.376Z",
   "posts": [
     {
       "blogId": "haion_yell",
@@ -4028,6 +4028,30 @@
       "status": "live",
       "firstSeenAt": "2026-12-03T20:12:54.262Z",
       "updatedAt": "2026-12-03T20:12:54.262Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haion_yell",
+      "logNo": "224506447611",
+      "title": "베트남 입국신고서 작성 방법 푸꾸옥·다낭 여행 전 필수 체크!",
+      "excerpt": "베트남 여행을 준비하고 있다면 항공권과 숙소 예약뿐 아니라 입국 절차도 미리 확인해 두는 것이 좋습니다. 특히 푸꾸옥이나 다낭처럼 한국인 여행객이 많이 찾는 지역으로 떠날 예정이라면 최근 변경된 입국 절차를 알아두셔야 하는데요. 2026년부터 베트남은 기존 입국 심사 절차에 더해 온라인 사전 입국 정보 신고 시스템인 PAI(Pre-Arrival Information)를 도입했습니다. 예전처럼 종이 입국신고서를 작성하는 방식과는 달라졌기 때문에 여행 전 미리 준비하면 좋은데요. 오늘은 베트남 입국신고서 작성 방법부터 준비물, QR코드 발급까지 정리해 보겠습니다. 1. 베트남 입국신고서 작성해야 할까? 먼저 알아둘 것은 베트남의 새로운 입국",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMDZfMTg2/MDAxNzk2NTYyMTU1Nzcy.AiaUwxMeM7Lu2BOJmYuezBQkDYkKAtMgRVfkiHfHZ50g.dZ-PndRW6Eyht9ORBiQnnDQViff0lWEcIas2Xcxb8vwg.JPEG/viarami-airport-5387490_1920_%281%29.jpg?type=w966",
+      "category": "해외핫이슈",
+      "tags": [
+        "여행",
+        "해외여행",
+        "베트남여행",
+        "베트남입국신고서",
+        "베트남입국qr",
+        "베트남입국심사",
+        "베트남입국",
+        "베트남입국신고"
+      ],
+      "publishedAt": "2026-12-08T01:00:00.000Z",
+      "sourceUrl": "https://blog.naver.com/haion_yell/224506447611",
+      "status": "live",
+      "firstSeenAt": "2026-12-08T06:28:22.376Z",
+      "updatedAt": "2026-12-08T06:28:22.376Z",
       "removedAt": null
     }
   ]
