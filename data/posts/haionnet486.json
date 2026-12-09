@@ -1,6 +1,6 @@
 {
   "blogId": "haionnet486",
-  "updatedAt": "2026-12-08T06:28:21.377Z",
+  "updatedAt": "2026-12-09T04:08:53.745Z",
   "posts": [
     {
       "blogId": "haionnet486",
@@ -4075,6 +4075,37 @@
       "status": "live",
       "firstSeenAt": "2026-12-08T06:28:21.377Z",
       "updatedAt": "2026-12-08T06:28:21.377Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haionnet486",
+      "logNo": "224509530772",
+      "title": "스미싱 문자 링크 눌렀다면? 확인 방법과 대처법 총정리",
+      "excerpt": "스미싱 문자를 받았다면 문자에 포함된 링크를 누르지 않고 한국인터넷진흥원(KISA)의 보호나 스미싱 확인 서비스를 통해 악성 여부를 확인할 수 있습니다. 이미 의심스러운 링크를 눌렀더라도 무조건 스마트폰이 해킹된 것은 아닌데요. 단순히 링크에 접속했는지, 개인정보를 입력했는지, 악성 앱까지 설치했는지에 따라 대처 방법이 달라집니다. 최근에는 택배 배송이나 교통 범칙금뿐만 아니라 개인정보 유출 피해보상금 지급까지 사칭하는 수법이 등장하고 있습니다. 오늘은 스미싱 문자를 구별하는 방법부터 링크 클릭 후 대처법, 피해를 예방하는 방법까지 알아보겠습니다. 스미싱 문자란 무엇일까요? 스미싱(Smishing)은 문자메시지",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMDlfMTgz/MDAxNzk2Nzc4MTU1OTMw.F1TzJ4L8VWSzbFFVebLrlDy2GM5Uxl0xmjN0XZjOMZ8g.ZozRpe9AEbWa_0I3vxVqz6Vr1E0zVJT6MIMUDWLm4fkg.PNG/%BD%BA%B9%CC%BD%CC_%B9%AE%C0%DA%2C_%B8%B5%C5%A9_%B4%AD%B7%B6%B4%D9%B8%E9_.png?type=w966",
+      "category": "일상",
+      "tags": [
+        "스미싱",
+        "스미싱문자",
+        "스미싱문자확인",
+        "스미싱문자신고",
+        "스미싱링크클릭",
+        "스미싱대처법",
+        "스미싱예방",
+        "스미싱피해",
+        "보호나라",
+        "문자사기",
+        "악성앱",
+        "스마트폰보안",
+        "개인정보보호",
+        "utm보안",
+        "하이온넷"
+      ],
+      "publishedAt": "2026-12-09T01:06:02.000Z",
+      "sourceUrl": "https://blog.naver.com/haionnet486/224509530772",
+      "status": "live",
+      "firstSeenAt": "2026-12-09T04:08:53.745Z",
+      "updatedAt": "2026-12-09T04:08:53.745Z",
       "removedAt": null
     }
   ]
