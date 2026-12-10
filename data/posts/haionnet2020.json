@@ -1,6 +1,6 @@
 {
   "blogId": "haionnet2020",
-  "updatedAt": "2026-12-08T06:28:22.653Z",
+  "updatedAt": "2026-12-10T08:21:06.956Z",
   "posts": [
     {
       "blogId": "haionnet2020",
@@ -3949,6 +3949,31 @@
       "status": "live",
       "firstSeenAt": "2026-12-08T06:28:22.653Z",
       "updatedAt": "2026-12-08T06:28:22.653Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haionnet2020",
+      "logNo": "224511067963",
+      "title": "스마트폰 해킹 확인 방법 내 휴대폰이 해킹당했다면 나타나는 증상은?",
+      "excerpt": "스마트폰 해킹 여부를 판단하려면 평소와 다른 이상 징후를 살펴보고 기기 설정과 계정 활동을 직접 점검하는 것이 중요합니다. 모든 이상 현상이 곧바로 해킹을 의미하는 것은 아니지만, 여러 신호가 겹치거나 금전·계정 침해 흔적이 보인다면 신속히 대응해야 합니다. 스마트폰 해킹이 의심될 때 흔히 나타나는 주요 증상은 다음과 같습니다. 첫째, 배터리 광탈과 과열 현상입니다. 기기를 사용하지 않는데도 배터리가 빠르게 줄어들거나 본체가 뜨거워진다면 보이지 않는 악성 앱이나 감시 프로그램이 백그라운드에서 데이터를 수집·전송하고 있을 가능성이 있습니다. 둘째, 비정상적인 데이터 사용량 급증입니다. 평소와 비슷한 패턴으로 이",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMDlfMTEy/MDAxNzk2ODEzNjY2OTE5.WL2UROY6Fd5_MHPfXOLxj3krLSeyGxA0TR5WdyMGrdUg.lStSKkH2h2F93RUHGX6pXoBSGFKNKCbWWeFSOQczA0wg.JPEG/900_photo-1760199789455-49098afd02f0.jpg?type=w966",
+      "category": "★일상 꿀팁",
+      "tags": [
+        "스마트폰해킹",
+        "해킹",
+        "스마트폰해킹예방",
+        "스마트폰해킹확인방법",
+        "아이폰해킹확인법",
+        "해킹확인",
+        "갤럭시해킹",
+        "핸드폰해킹",
+        "핸드폰해킹예방"
+      ],
+      "publishedAt": "2026-12-10T04:05:57.000Z",
+      "sourceUrl": "https://blog.naver.com/haionnet2020/224511067963",
+      "status": "live",
+      "firstSeenAt": "2026-12-10T08:21:06.956Z",
+      "updatedAt": "2026-12-10T08:21:06.956Z",
       "removedAt": null
     }
   ]

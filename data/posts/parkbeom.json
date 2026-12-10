@@ -1,6 +1,6 @@
 {
   "blogId": "parkbeom",
-  "updatedAt": "2026-12-08T06:28:22.923Z",
+  "updatedAt": "2026-12-10T08:21:07.422Z",
   "posts": [
     {
       "blogId": "parkbeom",
@@ -4024,6 +4024,33 @@
       "status": "live",
       "firstSeenAt": "2026-12-08T06:28:22.923Z",
       "updatedAt": "2026-12-08T06:28:22.923Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "parkbeom",
+      "logNo": "224510598464",
+      "title": "아이폰 배터리 오래 쓰는 법 겨울철 아이폰 배터리 빨리 닳는 이유와 해결방법",
+      "excerpt": "겨울이 되면 평소보다 배터리가 유난히 빠르게 줄어든다고 느끼는 경우가 있습니다. 아침에 충분히 충전하고 나왔는데 오후가 되기 전에 잔량이 크게 떨어지거나, 추운 야외에서 사진을 찍다가 갑자기 전원이 꺼지는 경험도 있을 수 있는데요. 이처럼 아이폰 배터리 빨리 닳음 현상은 단순히 배터리가 오래됐기 때문만은 아닙니다. 낮은 기온 자체가 배터리 성능에 영향을 줄 수 있기 때문입니다. 오늘은 겨울철 아이폰 배터리가 빨리 닳는 이유부터 갑자기 꺼지는 원인, 배터리 성능 확인 방법과 아이폰 배터리 오래 쓰는 법까지 정리해보겠습니다. 1. 겨울에는 왜 배터리가 더 빨리 줄어들까? 아이폰에는 충전식 리튬이온 배터리가 사용됩니다",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMTBfNzcg/MDAxNzk2ODM2NDM1MTI5.aS16RaA1aNc84hkLiUlga19uATnfZgXf-deh-sTXkXog.6C5WKpe4IK7XDg9Y8kv1tkDvnTPvysegt0kY4ira3aMg.JPEG/maxim-potkin-J2Cwjyve1Kg-unsplash_%281%29.jpg?type=w966",
+      "category": "일상",
+      "tags": [
+        "아이폰배터리빨리닳음",
+        "아이폰배터리오래쓰는법",
+        "아이폰겨울배터리",
+        "아이폰배터리방전",
+        "아이폰배터리성능",
+        "아이폰배터리최대용량",
+        "아이폰저전력모드",
+        "아이폰배터리수명",
+        "아이폰충전안됨",
+        "겨울철스마트폰관리",
+        "리튬이온배터리"
+      ],
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "sourceUrl": "https://blog.naver.com/parkbeom/224510598464",
+      "status": "live",
+      "firstSeenAt": "2026-12-10T08:21:07.422Z",
+      "updatedAt": "2026-12-10T08:21:07.422Z",
       "removedAt": null
     }
   ]

@@ -1,6 +1,6 @@
 {
   "blogId": "haion_yell",
-  "updatedAt": "2026-12-08T06:28:22.376Z",
+  "updatedAt": "2026-12-10T08:21:06.513Z",
   "posts": [
     {
       "blogId": "haion_yell",
@@ -4052,6 +4052,31 @@
       "status": "live",
       "firstSeenAt": "2026-12-08T06:28:22.376Z",
       "updatedAt": "2026-12-08T06:28:22.376Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haion_yell",
+      "logNo": "224510886033",
+      "title": "일본 여행 필수 준비물 비짓재팬웹 등록 방법과 주의사항 알아보기",
+      "excerpt": "일본 여행을 앞두고 있다면 항공권과 숙소 예약 외에도 미리 준비하면 좋은 것이 있습니다. 바로 일본 입국 절차를 간편하게 도와주는 비짓재팬웹(Visit Japan Web)인데요. 일본 입국 전 여권과 여행 일정, 숙소 정보 등을 온라인으로 등록하고 입국심사 및 세관신고에 필요한 QR코드를 발급받을 수 있는 서비스입니다. 특히 가족이나 아이와 함께 일본 여행을 떠나는 경우라면 동반 가족 정보까지 미리 등록해 두는 것이 좋은데요. 오늘은 비짓재팬웹 등록에 관해 자세히 알아보겠습니다. 비짓재팬웹 등록 꼭 해야 할까? 비짓재팬웹은 일본 정부에서 운영하는 공식 온라인 입국 수속 서비스입니다. 일본 입국 시 필요한 입국심사와 세관신고 정",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMTBfMjk5/MDAxNzk2ODY3MDA2ODYw.IQkFFdwhL6B6Gcw8EoDQkNv-BEalq3UhLouclEYbZBkg.bHuZX1q2a1bVomHXFMdzcy8Am45QNBgHx0I8VPRRvMwg.PNG/%BD%BA%C5%A9%B8%B0%BC%A6_2026-12-10_%BF%C0%C0%FC_10.43.12.png?type=w966",
+      "category": "해외핫이슈",
+      "tags": [
+        "일본여행",
+        "일본",
+        "일본비짓재팬",
+        "일본비짓재팬등록",
+        "일본비짓재팬웹",
+        "비짓재팬웹",
+        "비짓재팬웹등록방법",
+        "여행",
+        "해외여행"
+      ],
+      "publishedAt": "2026-12-10T01:44:29.000Z",
+      "sourceUrl": "https://blog.naver.com/haion_yell/224510886033",
+      "status": "live",
+      "firstSeenAt": "2026-12-10T08:21:06.513Z",
+      "updatedAt": "2026-12-10T08:21:06.513Z",
       "removedAt": null
     }
   ]

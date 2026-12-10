@@ -1,6 +1,6 @@
 {
   "blogId": "haiproxy",
-  "updatedAt": "2026-12-08T06:28:23.447Z",
+  "updatedAt": "2026-12-10T08:21:08.069Z",
   "posts": [
     {
       "blogId": "haiproxy",
@@ -4441,6 +4441,30 @@
       "status": "live",
       "firstSeenAt": "2026-12-08T06:28:23.447Z",
       "updatedAt": "2026-12-08T06:28:23.447Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haiproxy",
+      "logNo": "224511071020",
+      "title": "2026 스팀 할인 일정, 겨울 세일에서 게임 저렴하게 구매하는 방법",
+      "excerpt": "2026년 스팀(Steam)의 연간 할인 일정은 크게 네 번의 대형 계절 할인과 월별 장르 테마 축제로 구성됩니다. 상반기에는 봄 할인(3월 19일~26일)과 여름 할인(6월 25일~7월 9일)이 진행되었으며, 하반기에는 예년보다 앞당겨진 가을 할인(10월 1일~8일)에 이어 연말 최대 규모 행사인 겨울 할인이 마지막을 장식합니다. 2026년 스팀 겨울 세일은 태평양 표준시 기준 12월 17일 오전 10시부터 2027년 1월 4일 오전 10시까지 열리며, 한국 시간으로는 12월 18일 새벽 3시에 시작해 2027년 1월 5일 새벽 3시에 종료됩니다. 이외에도 2월·6월·10월의 스팀 넥스트 페스트와 추리·중세·덱빌딩·사이버펑크·오토 배틀러 RPG 등 매월 다양한 테마 할인 축",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMDlfMTkg/MDAxNzk2ODE0MjM3NzEw.YfKhGBdwY4XzXKcddw74Md5uISjzSQCljoL2O2uXeVog.ltAGlTX-drOmy98etzO8Z9aSsyLtcteadr_JBZqZsIog.JPEG/900_photo-1612287230202-1ff1d85d1bdf.jpg?type=w966",
+      "category": "★일상 TIP",
+      "tags": [
+        "스팀할인",
+        "스팀할인일정",
+        "스팀세일",
+        "12월스팀세일",
+        "스팀세일기간",
+        "스팀할인사이트",
+        "스팀할인쿠폰",
+        "스팀세일일정"
+      ],
+      "publishedAt": "2026-12-10T04:08:26.000Z",
+      "sourceUrl": "https://blog.naver.com/haiproxy/224511071020",
+      "status": "live",
+      "firstSeenAt": "2026-12-10T08:21:08.069Z",
+      "updatedAt": "2026-12-10T08:21:08.069Z",
       "removedAt": null
     }
   ]

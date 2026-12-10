@@ -1,6 +1,6 @@
 {
   "blogId": "haionnet486",
-  "updatedAt": "2026-12-09T04:08:53.745Z",
+  "updatedAt": "2026-12-10T08:21:05.228Z",
   "posts": [
     {
       "blogId": "haionnet486",
@@ -4106,6 +4106,43 @@
       "status": "live",
       "firstSeenAt": "2026-12-09T04:08:53.745Z",
       "updatedAt": "2026-12-09T04:08:53.745Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haionnet486",
+      "logNo": "224511179446",
+      "title": "양자내성암호(PQC)란? 뜻과 원리, 기업 보안에 필요한 이유",
+      "excerpt": "최근 잇따른 개인정보 유출 사고와 AI 기술의 발전으로 기업의 데이터 보안에 대한 관심이 높아지고 있습니다. 지난 12월 8일에는 현대카드 가맹점주의 개인정보 약 80만 건이 외부로 유출된 정황이 확인되었는데요. 여기에 지난 12월 4일에는 기존 암호체계의 안전성에 대한 우려가 커지면서 국내 정부도 양자내성암호(PQC) 전환 가이드라인을 준비하고 있다는 소식이 전해졌습니다. 현재 발생하는 개인정보 유출 사고에 대응하는 것만큼 미래의 암호 해독 위협에 대비하는 것도 중요해지고 있는 상황입니다. 오늘은 차세대 보안 기술인 양자내성암호(PQC)와 기업의 보안 환경을 개선할 수 있는 하이온넷의 양자 보안 서비스를 소개해 드리겠습",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMTBfMTU5/MDAxNzk2ODc5ODEyMDE3.YQeLOb-s3ypYvopm5tKok5OhKvHEmpsgzjqG1cPjVIYg.VI-8UnrA2VK2nAplu01FmO-69YSAMhvudt-Gb0j6ig4g.PNG/%BE%E7%C0%DA%B3%BB%BC%BA%BE%CF%C8%A3%C0%C7_%BF%F8%B8%AE%BF%CD_%B1%E2%BE%F7_%BA%B8%BE%C8_%281%29.png?type=w966",
+      "category": "UTM서비스",
+      "tags": [
+        "양자내성암호",
+        "PQC",
+        "양자컴퓨터",
+        "양자보안",
+        "개인정보유출",
+        "기업보안",
+        "네트워크보안",
+        "데이터암호화",
+        "포티게이트임대",
+        "포티게이트",
+        "차세대방화벽",
+        "기업VPN",
+        "IPsecVPN",
+        "보안관제",
+        "하이브리드암호화",
+        "하이온넷",
+        "양자내성암호뜻",
+        "양자내성암호란",
+        "양자내성암호전환",
+        "양자내성암호화",
+        "양자내성암호코인"
+      ],
+      "publishedAt": "2026-12-10T05:29:35.000Z",
+      "sourceUrl": "https://blog.naver.com/haionnet486/224511179446",
+      "status": "live",
+      "firstSeenAt": "2026-12-10T08:21:05.228Z",
+      "updatedAt": "2026-12-10T08:21:05.228Z",
       "removedAt": null
     }
   ]
