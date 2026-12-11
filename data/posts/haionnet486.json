@@ -1,6 +1,6 @@
 {
   "blogId": "haionnet486",
-  "updatedAt": "2026-12-10T08:21:05.228Z",
+  "updatedAt": "2026-12-11T09:46:30.332Z",
   "posts": [
     {
       "blogId": "haionnet486",
@@ -4143,6 +4143,67 @@
       "status": "live",
       "firstSeenAt": "2026-12-10T08:21:05.228Z",
       "updatedAt": "2026-12-10T08:21:05.228Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haionnet486",
+      "logNo": "224512467715",
+      "title": "양자내성암호란? 비트코인도 위협받는 양자컴퓨터 시대의 보안",
+      "excerpt": "양자컴퓨터가 발전하면 비트코인도 해킹당할 수 있을까요? 충분한 연산 능력을 갖춘 양자컴퓨터가 등장한다면 비트코인의 전자서명에 사용되는 암호체계가 위협받을 가능성이 있습니다. 이러한 미래의 보안 위협에 대응하기 위해 주목받고 있는 기술이 바로 양자내성암호(PQC)입니다. 물론 이러한 위협은 가상자산 시장에만 국한되지 않습니다. 기업의 금융 거래 정보, 개인정보, 내부 업무 시스템, 본·지사 간 VPN 통신에도 기존 암호 기술이 사용되고 있기 때문인데요. 오늘은 비트코인과 양자컴퓨터의 관계부터 양자내성암호의 개념, 하이온넷의 차세대 기업 네트워크 보안 서비스까지 알아보겠습니다. 비트코인, 양자컴퓨터에 해킹당할 수 있",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMTFfNDMg/MDAxNzk2OTY5MDE0NTgz.rcrdhZdt_rUrE4Xx59ZdVWVoyiKj1X53Ixuu7aAU8P4g.jMC3d2XbwZoaPwpoWmei4D0tM4tz2z5xTh8-mF405mog.PNG/ChatGPT_%C0%CC%B9%CC%C1%F6_2026%B3%E2_12%BF%F9_11%C0%CF_%BF%C0%C8%C4_03_03_17-1.png?type=w966",
+      "category": "기업용vpn전용회선",
+      "tags": [
+        "양자내성암호",
+        "pqc뜻",
+        "PQC",
+        "양자컴퓨터",
+        "비트코인",
+        "비트코인해킹",
+        "PQC보안",
+        "기업보안",
+        "포티게이트",
+        "데이터암호화",
+        "차세대방화벽",
+        "하이온넷",
+        "기업VPN",
+        "양자내성암호뜻",
+        "양자내성암호기업",
+        "양자내성암호코인"
+      ],
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "sourceUrl": "https://blog.naver.com/haionnet486/224512467715",
+      "status": "live",
+      "firstSeenAt": "2026-12-11T09:46:30.332Z",
+      "updatedAt": "2026-12-11T09:46:30.332Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haionnet486",
+      "logNo": "224512121310",
+      "title": "구글 패스키 설정 방법, 비밀번호 없이 로그인하는 법 총정리",
+      "excerpt": "구글 패스키를 설정하면 복잡한 비밀번호를 입력하지 않고도 지문 얼굴 인식, PIN 번호 등을 이용해 구글 계정에 로그인할 수 있습니다. 로그인 절차를 간소화할 수 있을 뿐만 아니라 기존 비밀번호 인증 방식보다 피싱 공격에도 강하다는 장점이 있는데요. 구글 계정은 Gmail, 유튜브, 구글 드라이브 등 다양한 서비스와 연결되어 있는 만큼 보안 관리가 중요합니다. 오늘은 패스키의 원리부터 설정 방법, 비밀번호 없이 로그인하는 방법과 사용 시 주의사항까지 알아보겠습니다. 구글 패스키란 무엇일까요? 패스키(Passkey)는 기존 비밀번호를 대신하는 디지털 인증 수단입니다. 사용자가 직접 비밀번호를 기억하고 입력하는 대신 스마트폰이나",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMTFfMjgy/MDAxNzk2OTUwNDUzMjE2.rgyXY2BNoDwkCQQDnKKdHENdj5vz0mUwtGyPDJgomqAg.dpqpKscL03SisxkybecgHJaTgKZ6SwJyhHQTfRmG-kgg.PNG/ChatGPT_%C0%CC%B9%CC%C1%F6_2026%B3%E2_12%BF%F9_11%C0%CF_%BF%C0%C0%FC_09_50_51-1.png?type=w966",
+      "category": "일상",
+      "tags": [
+        "구글패스키",
+        "구글패스키설정",
+        "패스키설정방법",
+        "비밀번호없이로그인",
+        "구글로그인",
+        "구글계정보안",
+        "패스키삭제",
+        "구글2단계인증",
+        "하이온넷",
+        "utm보안",
+        "구글패스키생성",
+        "구글패스키등록",
+        "구글패스키만들기"
+      ],
+      "publishedAt": "2026-12-11T01:06:55.000Z",
+      "sourceUrl": "https://blog.naver.com/haionnet486/224512121310",
+      "status": "live",
+      "firstSeenAt": "2026-12-11T09:46:30.332Z",
+      "updatedAt": "2026-12-11T09:46:30.332Z",
       "removedAt": null
     }
   ]
