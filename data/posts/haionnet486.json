@@ -1,6 +1,6 @@
 {
   "blogId": "haionnet486",
-  "updatedAt": "2026-12-11T09:46:30.332Z",
+  "updatedAt": "2026-12-14T08:37:50.728Z",
   "posts": [
     {
       "blogId": "haionnet486",
@@ -4204,6 +4204,42 @@
       "status": "live",
       "firstSeenAt": "2026-12-11T09:46:30.332Z",
       "updatedAt": "2026-12-11T09:46:30.332Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haionnet486",
+      "logNo": "224515564262",
+      "title": "UTM이란? 기업 네트워크 보안을 위한 주요 기능과 임대 서비스 안내",
+      "excerpt": "기업 규모가 커지고 사내 네트워크에 연결되는 업무 기기와 클라우드 활용이 늘어나면서, 단일 방화벽이나 개별 백신만으로는 다변화되는 사이버 위협에 대응하기 어려워지고 있습니다. UTM(Unified Threat Management, 통합위협관리)은 방화벽, 침입방지(IPS), VPN, 안티바이러스, 웹필터링 등 필수 보안 기능을 하나의 장비에 통합하여 일괄 제어할 수 있도록 구성된 네트워크 보안 솔루션입니다. 과거처럼 보안 기능별로 개별 장비를 따로 구축하고 관리하면 초기 도입 비용과 유지보수 부담이 커질 수밖에 없습니다. 반면 통합보안 장비를 활용하면 단일 시스템 안에서 트래픽과 보안 정책을 효율적으로 관리할 수 있어, 전산 전담 인력이 부",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMTRfMjI5/MDAxNzk3MjI0Nzc3Njk3.BtMhjtJjnKdLWD0Hyb8lpEi0eU8_DvI4d-GXuLQ89gog.ZWUfm1YHPV5W82KbUVs4aqRTPPDgp_q7kef_UbkFCh8g.PNG/%C4%AB%B5%E5%B4%BA%BD%BA_%B8%DE%C0%CE.png?type=w966",
+      "category": "UTM서비스",
+      "tags": [
+        "UTM",
+        "UTM임대",
+        "통합보안서비스",
+        "기업네트워크보안",
+        "하이온넷",
+        "방화벽",
+        "IPS",
+        "SSLVPN",
+        "보안관제",
+        "24시간보안관제",
+        "기업보안",
+        "기업보안솔루션",
+        "랜섬웨어차단",
+        "랜섬웨어",
+        "DLP",
+        "정보보안",
+        "네트워크보안",
+        "UTM방화벽",
+        "utm보안장비",
+        "utm보안"
+      ],
+      "publishedAt": "2026-12-14T05:04:12.000Z",
+      "sourceUrl": "https://blog.naver.com/haionnet486/224515564262",
+      "status": "live",
+      "firstSeenAt": "2026-12-14T08:37:50.728Z",
+      "updatedAt": "2026-12-14T08:37:50.728Z",
       "removedAt": null
     }
   ]
