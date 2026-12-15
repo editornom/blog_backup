@@ -1,6 +1,6 @@
 {
   "blogId": "haionnet486",
-  "updatedAt": "2026-12-14T08:37:50.728Z",
+  "updatedAt": "2026-12-15T14:42:20.886Z",
   "posts": [
     {
       "blogId": "haionnet486",
@@ -4240,6 +4240,40 @@
       "status": "live",
       "firstSeenAt": "2026-12-14T08:37:50.728Z",
       "updatedAt": "2026-12-14T08:37:50.728Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haionnet486",
+      "logNo": "224516648063",
+      "title": "QR코드 함부로 찍으면 위험한 이유! 큐싱 피해 대처법",
+      "excerpt": "카페 메뉴판부터 음식점 주문, 주차 요금 결제, 공유 킥보드 이용까지 QR코드는 우리 일상에서 쉽게 접할 수 있는 기술입니다. 하지만 이러한 편리함을 악용해 개인정보와 금융정보를 탈취하는 큐싱(Qshing)이라는 사이버 범죄가 발생하고 있는데요. 2026년 1월 한국인터넷진흥원(KISA)은 정부기관과 연구기관을 사칭한 큐싱 공격에 대한 주의를 당부했으며, 같은 해 7월 식품의약품안전처에서도 위조 QR코드를 이용한 사기 예방 수칙을 안내했습니다. QR코드는 겉모습만으로 정상 여부를 판단히기 어려운 만큼 이용자의 각별한 주의가 필요합니다. 오늘은 큐싱이 무엇인지부터 QR코드 해킹의 위험성, 피해 예방법과 대처법까지 알아보겠습니다.",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMTVfMTAg/MDAxNzk3Mjk0NjY2MjAz.bYK9EbYbeOtI_au8tULMCm87j9dAkw3PlSBthq4T6QMg.trbQKgd-s0PapXcnXhuK0bEHer0l3a5ZzN9yWgaWp8Yg.PNG/ChatGPT_%C0%CC%B9%CC%C1%F6_2026%B3%E2_12%BF%F9_15%C0%CF_%BF%C0%C0%FC_09_21_34-7.png?type=w966",
+      "category": "일상",
+      "tags": [
+        "큐싱",
+        "큐싱예방",
+        "큐싱이란",
+        "qr코드",
+        "qr코드해킹",
+        "qr코드스캔",
+        "큐싱사기",
+        "큐싱예방법",
+        "큐싱피해대처법",
+        "qr코드사기",
+        "스마트폰해킹",
+        "개인정보유출",
+        "악성앱",
+        "사이버보안",
+        "하이온넷",
+        "utm보안",
+        "qr코드인식",
+        "큐싱사례"
+      ],
+      "publishedAt": "2026-12-15T00:38:55.000Z",
+      "sourceUrl": "https://blog.naver.com/haionnet486/224516648063",
+      "status": "live",
+      "firstSeenAt": "2026-12-15T14:42:20.886Z",
+      "updatedAt": "2026-12-15T14:42:20.886Z",
       "removedAt": null
     }
   ]
