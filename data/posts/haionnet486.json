@@ -1,6 +1,6 @@
 {
   "blogId": "haionnet486",
-  "updatedAt": "2026-12-15T14:42:20.886Z",
+  "updatedAt": "2026-12-16T08:56:30.669Z",
   "posts": [
     {
       "blogId": "haionnet486",
@@ -4274,6 +4274,41 @@
       "status": "live",
       "firstSeenAt": "2026-12-15T14:42:20.886Z",
       "updatedAt": "2026-12-15T14:42:20.886Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haionnet486",
+      "logNo": "224518476070",
+      "title": "학원 독서실 학습집중도 높이는 유해사이트·앱 차단 도입가이드",
+      "excerpt": "학원이나 관리형 독서실에서 학생들의 학습 집중도를 높이려면 인터넷 강의와 학습자료는 자유롭게 이용하면서 게임, SNS, 웹툰 등 학습에 방해되는 콘텐츠의 접속을 제한할 수 있어야 합니다. 하지만 태블릿과 노트북을 확용한 학습이 보편화되면서 학생들의 기기 사용을 일일이 확인하는 데에는 한계가 있는데요. 이러한 문제를 해결하기 위해 하이온넷은 UTM 방화벽을 기반으로 유해사이트차단 및 앱 차단 서비스를 제공하고 있습니다. 오늘은 학원과독서실 운영자분들을 위해 서비스의 주요 기능부터 실제 도입 시 확인해야 할 사항까지 알아보겠습니다. 일반 공유기로 유해사이트차단이 어려운 이유는? 일반 공유기에도 특정 인터넷 주소의",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMTZfNzUg/MDAxNzk3MzgxNTE2NzQ0.2CkuTpsKAdQlN6zYfovxWDc2IB5puAnts1Tv4I_uNbEg.JCajEI6j5RECWoJyoYK_IvjvNfhdJcbbWzuANR4p83Ug.PNG/%C7%D0%BF%F8%26middot%3B%B5%B6%BC%AD%BD%C7_%C0%AF%C7%D8%BB%E7%C0%CC%C6%AE_%C2%F7%B4%DC_%B5%B5%C0%D4_%B0%A1%C0%CC%B5%E5.png?type=w966",
+      "category": "유해사이트차단",
+      "tags": [
+        "유해사이트차단",
+        "학원인터넷",
+        "학원인터넷설치비교",
+        "utm방화벽",
+        "학원와이파이",
+        "vpn우회차단",
+        "앱차단",
+        "관리형독서실",
+        "관리형독서실인터넷",
+        "화이트리스트",
+        "블랙리스트",
+        "스터디카페",
+        "스터디카페인터넷",
+        "게임차단",
+        "게임차단방법",
+        "sns차단",
+        "네트워크보안",
+        "하이온넷",
+        "학생관리"
+      ],
+      "publishedAt": "2026-12-16T00:49:51.000Z",
+      "sourceUrl": "https://blog.naver.com/haionnet486/224518476070",
+      "status": "live",
+      "firstSeenAt": "2026-12-16T08:56:30.669Z",
+      "updatedAt": "2026-12-16T08:56:30.669Z",
       "removedAt": null
     }
   ]

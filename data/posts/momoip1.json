@@ -1,6 +1,6 @@
 {
   "blogId": "momoip1",
-  "updatedAt": "2026-12-10T08:21:07.743Z",
+  "updatedAt": "2026-12-16T08:56:33.238Z",
   "posts": [
     {
       "blogId": "momoip1",
@@ -3978,6 +3978,38 @@
       "status": "live",
       "firstSeenAt": "2026-12-10T08:21:07.743Z",
       "updatedAt": "2026-12-10T08:21:07.743Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "momoip1",
+      "logNo": "224519027720",
+      "title": "인스타그램 계정 해킹당했을 때 복구 방법 총정리",
+      "excerpt": "인스타그램 계정 해킹으로 로그인이 불가능해졌다면 인스타그램에서 제공하는 공식 계정 복구 페이지를 이용해야 합니다. 해커가 비밀번호뿐만 아니라 이메일 주소와 전화번호까지 변경했더라도 본인 확인 절차를 통해 복구를 시도할 수 있는데요. 최근 메타는 기존에 사용하던 기기 인식과 본인 확인 절차를 개선하는 등 계정 복구 기능을 강화하고 있습니다. 다만 해킹 피해 상황에 따라 복구 방법이 달라질 수 있으므로 자신의 계정 상태를 먼저 파악하는 것이 중요합니다. 오늘은 인스타그램 해킹 복구 방법부터 로그인 정보가 변경됐을 때의 대처법, 추가 피해를 예방하기 위한 보안 설정까지 알아보겠습니다. 인스타그램 계정 해킹 증상은",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMTZfMjUg/MDAxNzk3NDA0OTgwODA1.sqGEk9aVFBy7lpJ7Q8R7dJo3oy0fk71QOLWODPo_OhIg.FGHtVGHz8T3oHvRTO4dhuTdTPkB-7qflxGFVJlPu_lkg.PNG/%C0%CE%BD%BA%C5%B8%B1%D7%B7%A5_%C7%D8%C5%B7_%B0%E8%C1%A4_%BA%B9%B1%B8_%C3%D1%C1%A4%B8%AE-2.png?type=w966",
+      "category": "IT/테크",
+      "tags": [
+        "인스타그램계정해킹",
+        "인스타그램해킹",
+        "인스타그램해킹복구",
+        "인스타그램계정복구",
+        "인스타그램해킹신고",
+        "인스타해킹",
+        "인스타계정복구",
+        "인스타그램비밀번호변경",
+        "인스타그램2단계인증",
+        "인스타그램로그인오류",
+        "인스타그램",
+        "인스타그램이메일변경",
+        "sns해킹",
+        "개인정보보호",
+        "고정ip",
+        "모모아이피"
+      ],
+      "publishedAt": "2026-12-16T07:15:17.000Z",
+      "sourceUrl": "https://blog.naver.com/momoip1/224519027720",
+      "status": "live",
+      "firstSeenAt": "2026-12-16T08:56:33.238Z",
+      "updatedAt": "2026-12-16T08:56:33.238Z",
       "removedAt": null
     }
   ]

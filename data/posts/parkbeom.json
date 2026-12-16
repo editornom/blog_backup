@@ -1,6 +1,6 @@
 {
   "blogId": "parkbeom",
-  "updatedAt": "2026-12-10T08:21:07.422Z",
+  "updatedAt": "2026-12-16T08:56:32.907Z",
   "posts": [
     {
       "blogId": "parkbeom",
@@ -4051,6 +4051,37 @@
       "status": "live",
       "firstSeenAt": "2026-12-10T08:21:07.422Z",
       "updatedAt": "2026-12-10T08:21:07.422Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "parkbeom",
+      "logNo": "224518860604",
+      "title": "운전면허증 갱신 인터넷 신청 방법, 기간 확인부터 준비물까지",
+      "excerpt": "운전면허증 갱신, 이제는 운전면허시험장이나 경찰서에 직접 방문하지 않아도 인터넷으로 신청할 수 있습니다. 다만 면허 종류와 나이, 건강검진 여부에 따라 온라인 신청 가능 여부가 달라지며, 새로 발급된 실물 면허증은 직접 방문하여 수령해야 하는데요. 특히 2026년부터는 운전면허증 갱신기간 산정 기준이 변경되면서 기존 면허증에 표시된 날짜와 실제 갱신 기간이 다를 수 있습니다. 오늘은 운전면허증 갱신기간 확인 방법부터 인터넷 신청 절차, 준비물, 발급 비용, 기간을 놓쳤을 때 발생하는 과태료까지 자세히 알아보겠습니다. 운전면허증 갱신기간, 어떻게 변경됐을까요? 2026년 1월 1일부터 개정된 도로교통법에 따라 운전면허증",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMTZfMTgw/MDAxNzk3Mzk4MjgyODUw.kNCLy1c66Kr2Cpx484qpobC3bN_nEBH2mwC2T4nb9VEg.CxnebIgtNtBirFHuhBWlO_Mr6i9kjdpEvgrWnMJs5rMg.PNG/%BF%EE%C0%FC%B8%E9%C7%E3%C1%F5_%C0%CE%C5%CD%B3%DD_%B0%BB%BD%C5_%B9%E6%B9%FD-5.png?type=w966",
+      "category": "쿨아이피",
+      "tags": [
+        "운전면허증갱신",
+        "운전면허증인터넷갱신",
+        "운전면허증갱신기간",
+        "운전면허증갱신방법",
+        "운전면허증갱신준비물",
+        "운전면허적성검사",
+        "운전면허갱신",
+        "운전면허조회",
+        "운전면허갱신비용",
+        "운전면허과태료",
+        "2종운전면허갱신",
+        "1종운전면허적성검사",
+        "안전운전통합민원",
+        "교통민원24",
+        "쿨아이피"
+      ],
+      "publishedAt": "2026-12-16T05:22:02.000Z",
+      "sourceUrl": "https://blog.naver.com/parkbeom/224518860604",
+      "status": "live",
+      "firstSeenAt": "2026-12-16T08:56:32.907Z",
+      "updatedAt": "2026-12-16T08:56:32.907Z",
       "removedAt": null
     }
   ]
