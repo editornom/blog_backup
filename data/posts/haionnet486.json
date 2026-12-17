@@ -1,6 +1,6 @@
 {
   "blogId": "haionnet486",
-  "updatedAt": "2026-12-16T08:56:30.669Z",
+  "updatedAt": "2026-12-17T22:52:20.032Z",
   "posts": [
     {
       "blogId": "haionnet486",
@@ -4309,6 +4309,39 @@
       "status": "live",
       "firstSeenAt": "2026-12-16T08:56:30.669Z",
       "updatedAt": "2026-12-16T08:56:30.669Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haionnet486",
+      "logNo": "224519952137",
+      "title": "토스뱅크 애플페이 등록 방법부터 사용처까지 총정리",
+      "excerpt": "안녕하세요. 하이온넷입니다. 아이폰을 사용하면서 토스뱅크 체크카드를 애플페이에 등록할 수 있어 아쉬웠던 분들이 많으실 텐데요. 지난 12월 3일부터 토스뱅크 애플페이 서비스가 시작되면서 실물 카드 없이도 간편하게 결제할 수 있게 되었습니다. 현대카드와 카카오뱅크에 이어 토스뱅크가지 합류하면서 국내 아이폰 이용자들의 결제 선택지가 더욱 넓어졌는데요. 오늘은 토스뱅크 애플페이 등록 방법부터 사용처, 교통카드, 해외결제 및 주의사항까지 자세히 알아보겠습니다. 토스뱅크 애플페이, 어떤 카드가 등록될까요? 토스뱅크에서 발급받은 모든 종류의 카드가 등록되는 것은 아닙니다. 현재 공식적으로 안내된 지원 대상은 다음과 같",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMTdfMjEx/MDAxNzk3NDcxNzQ0ODAy.kZQrKOJ9rCgswT9LswMoBQKKogFpR-V-sTbgNb_080Yg.n8rN3O8cmZqo8J0ZYrf-_GQoU-y7-k2sE111b78vWQsg.PNG/%C5%E4%BD%BA%B9%F0%C5%A9_%BE%D6%C7%C3%C6%E4%C0%CC_%B5%EE%B7%CF%26middot%3B%BB%E7%BF%EB_%C3%D1%C1%A4%B8%AE-1.png?type=w966",
+      "category": "일상",
+      "tags": [
+        "토스뱅크애플페이교통카드",
+        "토스뱅크애플페이",
+        "토스뱅크애플페이등록",
+        "토스뱅크애플페이카드",
+        "토스뱅크애플페이도입",
+        "애플페이등록방법",
+        "애플페이사용처",
+        "토스뱅크체크카드",
+        "애플페이등록",
+        "애플페이티머니",
+        "애플페이해외결제",
+        "아이폰결제",
+        "애플워치결제",
+        "간편결제",
+        "하이온넷",
+        "모바일결제",
+        "애플페이토스뱅크"
+      ],
+      "publishedAt": "2026-12-17T01:49:47.000Z",
+      "sourceUrl": "https://blog.naver.com/haionnet486/224519952137",
+      "status": "live",
+      "firstSeenAt": "2026-12-17T22:52:20.032Z",
+      "updatedAt": "2026-12-17T22:52:20.032Z",
       "removedAt": null
     }
   ]

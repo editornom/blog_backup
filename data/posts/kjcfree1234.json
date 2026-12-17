@@ -1,6 +1,6 @@
 {
   "blogId": "kjcfree1234",
-  "updatedAt": "2026-12-08T06:28:23.706Z",
+  "updatedAt": "2026-12-17T22:52:22.580Z",
   "posts": [
     {
       "blogId": "kjcfree1234",
@@ -4524,6 +4524,38 @@
       "status": "live",
       "firstSeenAt": "2026-12-08T06:28:23.706Z",
       "updatedAt": "2026-12-08T06:28:23.706Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "kjcfree1234",
+      "logNo": "224520343189",
+      "title": "연말 남은 연차, 안쓰면 사라질까? 연차수당 계산 방법",
+      "excerpt": "안녕하세요. 하이온애드입니다. 어느덧 2026년의 마지막 달인 12월도 절반이 지나갔습니다. 연말이 다가오면서 올해 사용하지 못한 연차를 어떻게 처리해야 할지 고민하는 직장인분들이 많으실 텐데요. 남은 연차는 사용기간이 지나면 원칙적으로 소멸하지만, 미사용 연차수당까지 무조건 사라지는 것은 아닙니다. 회사의 연차 관리 방식과 연차 사용촉진제도 시행 여부에 따라 달라질 수 있습니다. 오늘은 연말 연차 소진 기준부터 연차수당 계산 방법, 지급 조건까지 자세히 알아보겠습니다. 연차는 얼마나 발생할까요? 근로기준법에 따르면 상시 근로자 5인 이상 사업장에서 주 소정근로시간이 평균 15시간 이상인 근로자는 일정 요건을 충족",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMTdfMjc0/MDAxNzk3NDg4ODcyNTk3.ozVpSq6TS-jRYReD_1MLeQKrqyo_plbTDpMftDE67_cg.f6EdMUodyFI33Y3fdVfZFO_cjAEeB9nd-JiU6wdDIMog.PNG/%BF%AC%B8%BB_%B3%B2%C0%BA_%BF%AC%C2%F7%2C_%BC%F6%B4%E7_%B0%E8%BB%EA%B9%FD-2.png?type=w966",
+      "category": "일상꿀팁",
+      "tags": [
+        "연차수당",
+        "연차수당계산방법",
+        "연차수당계산",
+        "연말연차소진",
+        "연차소진",
+        "미사용연차수당",
+        "연차사용촉진제도",
+        "연차촉진제",
+        "연차사용촉진",
+        "연차소멸",
+        "연차발생기준",
+        "신입사원연차",
+        "직장인연차",
+        "통상임금",
+        "하이온애드",
+        "신입사원연차발생기준"
+      ],
+      "publishedAt": "2026-12-17T06:30:37.000Z",
+      "sourceUrl": "https://blog.naver.com/kjcfree1234/224520343189",
+      "status": "live",
+      "firstSeenAt": "2026-12-17T22:52:22.580Z",
+      "updatedAt": "2026-12-17T22:52:22.580Z",
       "removedAt": null
     }
   ]

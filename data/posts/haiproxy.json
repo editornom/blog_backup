@@ -1,6 +1,6 @@
 {
   "blogId": "haiproxy",
-  "updatedAt": "2026-12-15T14:42:23.191Z",
+  "updatedAt": "2026-12-17T22:52:22.307Z",
   "posts": [
     {
       "blogId": "haiproxy",
@@ -4497,6 +4497,38 @@
       "status": "live",
       "firstSeenAt": "2026-12-15T14:42:23.191Z",
       "updatedAt": "2026-12-15T14:42:23.191Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haiproxy",
+      "logNo": "224520269228",
+      "title": "디스코드 해킹 당했다면? 악성코드 감염 확인 및 대처법",
+      "excerpt": "안녕하세요. 하이프록시입니다! 게임뿐만 아니라 업무, 취미 활동, 커뮤니티 운영 등 다양한 목적으로 디스코드를 이용하는 분들이 많습니다. 하지만 이용자들이 주고받는 메시지와 파일. 외부 링크를 악용한 사이버 범죄에도 주의해야하는데요. 디스코드 해킹이 의심된다면 비밀번호 변경과 함께 연결된 기기, 외부 앱의 접근 권한, 악성코드 감염 여부까지 확인해야 합니다. 오늘은 디스코드 악성코드의 주요 감염 경로부터 계정 해킹 확인 방법, 피해 발생 시 대처법까지 자세히 알아보겠습니다. 디스코드 해킹은 어떻게 발생할까요? 디스코드 해킹은 서비스 자체의 보안 취약점뿐만 아니라 이용자를 속여 개인정보를 탈취하는 피싱이나 악성",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMTdfMTEg/MDAxNzk3NDg1Nzg3Nzk5.ElV3pP3oViVh4y-PlDHLsG-M1z4INYBXrJ6WPyPMZiUg.na_zyYeqy6PsxW9_JccspSkTdAwrdvkDJrbtQu7d-9cg.PNG/%B5%F0%BD%BA%C4%DA%B5%E5_%BE%C7%BC%BA%C4%DA%B5%E5_%B0%E6%B0%ED-1.png?type=w966",
+      "category": "★일상 TIP",
+      "tags": [
+        "디스코드",
+        "디스코드해킹",
+        "디스코드악성코드",
+        "디스코드해킹확인",
+        "디스코드계정복구",
+        "디스코드해킹대처법",
+        "디스코드보안",
+        "디스코드2단계인증",
+        "디스코드니트로",
+        "악성코드",
+        "악성코드검사",
+        "인포스틸러",
+        "계정해킹",
+        "사이버보안",
+        "하이프록시",
+        "디스코드로그인"
+      ],
+      "publishedAt": "2026-12-17T05:39:31.000Z",
+      "sourceUrl": "https://blog.naver.com/haiproxy/224520269228",
+      "status": "live",
+      "firstSeenAt": "2026-12-17T22:52:22.307Z",
+      "updatedAt": "2026-12-17T22:52:22.307Z",
       "removedAt": null
     }
   ]

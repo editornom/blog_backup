@@ -1,6 +1,6 @@
 {
   "blogId": "parkbeom",
-  "updatedAt": "2026-12-16T08:56:32.907Z",
+  "updatedAt": "2026-12-17T22:52:21.776Z",
   "posts": [
     {
       "blogId": "parkbeom",
@@ -4082,6 +4082,38 @@
       "status": "live",
       "firstSeenAt": "2026-12-16T08:56:32.907Z",
       "updatedAt": "2026-12-16T08:56:32.907Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "parkbeom",
+      "logNo": "224520493055",
+      "title": "유튜브 리캡 안뜨는 이유와 해결 방법 총정리",
+      "excerpt": "2026년 한 해 동안 내가 가장 많이 시청한 유튜버와 영상은 무엇일까요? 유튜브가 지난 12월 1일부터 개인별 시청 기록을 분석해 보여주는 연말 결산 서비스인 '2026 유튜브 리캡'을 순차적으로 공개했습니다. 유튜브 앱 하다느이 프로필 메뉴 또는 공식 리캡 페이지에서 확인할 수 있는데요. 다른 사람에게는 나타나는 리캡이 내 계정에서는 보이지 않아 당황하는 분들도 계실겁니다. 오늘은 유튜브 리캡 보는 법부터 안뜨는 이유, 해결 방법까지 자세히 알아보겠습니다. 2026 유튜브 리캡이란? 유튜브 리캡(YouTube Recap)은 한 해 동안 이용자가 시청한 콘텐츠를 분석해 개인의 관심사와 콘텐츠 소비 성향을 카드 형태로 보여주는 기",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMTdfMjgg/MDAxNzk3NDk1NTI3NDU2.ur-SI-SjeXtmT5T5vWzlgQWiDDg5Y2G7irdy1Cq5JUkg.xeYFrOU9RqX9JHKgiM5luLLn6En6eXcLaA6Jtzc5Bwog.PNG/%C0%AF%C6%A9%BA%EA_%B8%AE%C4%B8_%BA%B8%B4%C2_%B9%FD_%C3%D1%C1%A4%B8%AE.png?type=w966",
+      "category": "일상",
+      "tags": [
+        "유튜브리캡",
+        "유튜브리캡보는법",
+        "유튜브리캡2026",
+        "유튜브리캡안뜸",
+        "유튜브리캡안나옴",
+        "유튜브리캡안됨",
+        "유튜브리캡확인방법",
+        "유튜브리캡오류",
+        "유튜브시청기록",
+        "유튜브연말결산",
+        "유튜브뮤직리캡",
+        "유튜브리캡링크",
+        "유튜브사용법",
+        "유튜브설정",
+        "고정ip",
+        "쿨아이피"
+      ],
+      "publishedAt": "2026-12-17T08:20:22.000Z",
+      "sourceUrl": "https://blog.naver.com/parkbeom/224520493055",
+      "status": "live",
+      "firstSeenAt": "2026-12-17T22:52:21.776Z",
+      "updatedAt": "2026-12-17T22:52:21.776Z",
       "removedAt": null
     }
   ]
