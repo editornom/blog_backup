@@ -1,6 +1,6 @@
 {
   "blogId": "momoip1",
-  "updatedAt": "2026-12-16T08:56:33.238Z",
+  "updatedAt": "2026-12-18T22:51:34.552Z",
   "posts": [
     {
       "blogId": "momoip1",
@@ -4010,6 +4010,37 @@
       "status": "live",
       "firstSeenAt": "2026-12-16T08:56:33.238Z",
       "updatedAt": "2026-12-16T08:56:33.238Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "momoip1",
+      "logNo": "224521583927",
+      "title": "스마트폰 용량 정리 방법! 아이폰·갤럭시 저장공간 늘리기",
+      "excerpt": "스마트폰을 사용하다 보면 사진이나 동영상을 많이 삭제하지 않았는데도 저장공간이 부족하다는 알림이 나타날 때가 있습니다. 사진과 영상뿐만 아니라 메신저 첨부파일, 앱 캐시, 다운로드 파일 등이 지속적으로 쌓이기 때문인데요. 스마트폰 용량 정리는 별도의 유료 앱을 설치하지 않아도 기본 설정과 파일 관리 기능을 활용해 진행할 수 있습니다. 오늘은 아이폰과 갤럭시 사용자 모두 활용할 수 있는 스마트폰 저장공간 확보 방법 6가지를 알아보겠습니다. 스마트폰 저장공간은 어떻게 확인할까요? 스마트폰 용량 정리를 시작하기 전에는 어떤 항목이 저장공간을 많이 차지하고 있는지 확인해야 합니다. 사진이 원인이라고 생각했지만 실제",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMThfMzkg/MDAxNzk3NTY4MjM4NjAz.jF9uViL2xa84mSRaXFxeXnpUZ4PdVLJ_nvDUlcipxSog.bh9TNkIfG_sxEN6BcPZX3OmLCnjzEibh2XcE4P624Awg.PNG/%BD%BA%B8%B6%C6%AE%C6%F9_%C0%FA%C0%E5%B0%F8%B0%A3_%C1%A4%B8%AE_%B0%A1%C0%CC%B5%E5_%281%29.png?type=w966",
+      "category": "모모아이피",
+      "tags": [
+        "스마트폰용량정리",
+        "스마트폰저장공간",
+        "핸드폰용량부족",
+        "핸드폰용량정리",
+        "아이폰용량정리",
+        "갤럭시용량정리",
+        "카카오톡캐시삭제",
+        "카카오톡용량줄이기",
+        "스마트폰용량늘리기",
+        "사진용량줄이기",
+        "저장공간부족",
+        "스마트폰백업",
+        "스마트폰관리",
+        "모모아이피",
+        "kt고정ip"
+      ],
+      "publishedAt": "2026-12-18T04:48:42.000Z",
+      "sourceUrl": "https://blog.naver.com/momoip1/224521583927",
+      "status": "live",
+      "firstSeenAt": "2026-12-18T22:51:34.552Z",
+      "updatedAt": "2026-12-18T22:51:34.552Z",
       "removedAt": null
     }
   ]
