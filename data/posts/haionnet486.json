@@ -1,6 +1,6 @@
 {
   "blogId": "haionnet486",
-  "updatedAt": "2026-12-22T01:34:20.814Z",
+  "updatedAt": "2026-12-22T23:53:03.500Z",
   "posts": [
     {
       "blogId": "haionnet486",
@@ -4404,6 +4404,36 @@
       "status": "live",
       "firstSeenAt": "2026-12-22T01:34:20.814Z",
       "updatedAt": "2026-12-22T01:34:20.814Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haionnet486",
+      "logNo": "224526695828",
+      "title": "챗GPT 워크 탭이 사라졌다? 기능 통합과 달라진 사용법",
+      "excerpt": "최근 챗GPT에 접속했을 때 기존에 사용하던 워크(Work) 탭이 사라져 당황하신 분들이 계실텐데요. 결론부터 말씀드리면 워크 기능 자체가 삭제된 것이 아니라 기존 채팅(Chat) 기능과 하나로 통합된 것입니다. 오픈AI는 206년 12월 14일 챗GPT 업데이트를 통해 채팅과 워크를 하나의 환경으로 통합한다고 발표했습니다. 이제 간단한 질문부터 문서 작성, 프레젠테이션 제작, 웹사이트 구축까지 하나의 대화창에서 진행할 수 있게 되었는데요, 이번 챗GPT 기능 통합으로 무엇이 달라졌는지, 기존 워크 기능은 어떻게 사용하는지 자세히 알아보겠습니다. 챗GPT 워크 탭은 왜 사라졌을 까요? 기존 챗GPT는 일반적인 질문과 답변을 위한 Chat과 복잡",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjJfMjI5/MDAxNzk3OTIzODYxMzg0.dwAZmDccN9Pr-TRLTrm_N-lIQo8PUiR9WcC_vAjSlcwg.OQZyc_QBepwFiaQFUyPYkM7Ic447WG9GqB1EuBYRaNAg.PNG/%C3%AAGPT_%BF%F6%C5%A9_%C5%C7_%C5%EB%C7%D5_%BE%C8%B3%BB.png?type=w966",
+      "category": "일상",
+      "tags": [
+        "챗GPT",
+        "챗GPT워크",
+        "챗gpt워크차이",
+        "챗GPT워크기능",
+        "챗GPT업데이트",
+        "챗GPT기능",
+        "챗GPT기능통합",
+        "챗GPT사용법",
+        "챗GPT업무활용",
+        "챗GPT워크탭",
+        "챗GPT사용한도",
+        "챗GPT플러스",
+        "오픈AI",
+        "AI업무자동화"
+      ],
+      "publishedAt": "2026-12-22T07:34:01.000Z",
+      "sourceUrl": "https://blog.naver.com/haionnet486/224526695828",
+      "status": "live",
+      "firstSeenAt": "2026-12-22T23:53:03.500Z",
+      "updatedAt": "2026-12-22T23:53:03.500Z",
       "removedAt": null
     }
   ]

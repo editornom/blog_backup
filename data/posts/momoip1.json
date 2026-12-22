@@ -1,6 +1,6 @@
 {
   "blogId": "momoip1",
-  "updatedAt": "2026-12-18T22:51:34.552Z",
+  "updatedAt": "2026-12-22T23:53:05.868Z",
   "posts": [
     {
       "blogId": "momoip1",
@@ -4041,6 +4041,37 @@
       "status": "live",
       "firstSeenAt": "2026-12-18T22:51:34.552Z",
       "updatedAt": "2026-12-18T22:51:34.552Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "momoip1",
+      "logNo": "224526464697",
+      "title": "스마일게이트 개인정보 유출 6,953건! 이메일 노출 대처법",
+      "excerpt": "2026년 12월 16일, 스마일게이트에서 외부인의 무단 접근으로 총 6,953건의 개인정보가 유출됐다는 소식이 전해졌습니다. 유출된 정보는 주로 이메일 주소와 회원번호이며, 결제 정보와 주민등록번호는 유출 항목에 포함되지 않은 것으로 발표됐는데요. 금융정보가 유출되지 않았더라도 안심하기는 어렵습니다. 이메일 주소는 여러 온라인 서비스의 로그인과 본인인증, 비밀번호 재설정 등에 활용되기 때문에 피싱이나 계정 탈취 시동에 악용될 가능성이 있기 때문입니다. 오늘은 스마일게이트 개인정보 유출 사고의 주요 내용부터 유출 여부 확인 방법, 이메일 노출 시 점검해야 할 사항과 2차 피해 예방법까지 알아보겠습니다. 스마일게이트 개",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjJfMzAw/MDAxNzk3OTE1MTM5Mzk5.SRW_829rm4-8t2lm3GuOSbEe-Or-wknczGkpS-Ozt2kg.0ZWDSVag-OK5rmY81D9Tb_84rdSNf-zz5pRdZa7os0cg.PNG/%BD%BA%B8%B6%C0%CF%B0%D4%C0%CC%C6%AE_%B0%B3%C0%CE%C1%A4%BA%B8_%C0%AF%C3%E2_%B4%EB%C3%B3%B9%FD.png?type=w966",
+      "category": "IT/테크",
+      "tags": [
+        "스마일게이트개인정보유출",
+        "스마일게이트",
+        "스토브개인정보유출",
+        "스토브",
+        "개인정보유출",
+        "이메일유출",
+        "개인정보유출확인",
+        "개인정보유출대처법",
+        "피싱메일",
+        "이메일해킹",
+        "계정보안",
+        "2단계인증",
+        "비밀번호변경",
+        "개인정보보호",
+        "모모아이피"
+      ],
+      "publishedAt": "2026-12-22T04:59:10.000Z",
+      "sourceUrl": "https://blog.naver.com/momoip1/224526464697",
+      "status": "live",
+      "firstSeenAt": "2026-12-22T23:53:05.868Z",
+      "updatedAt": "2026-12-22T23:53:05.868Z",
       "removedAt": null
     }
   ]

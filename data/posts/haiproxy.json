@@ -1,6 +1,6 @@
 {
   "blogId": "haiproxy",
-  "updatedAt": "2026-12-22T01:34:23.377Z",
+  "updatedAt": "2026-12-22T23:53:06.211Z",
   "posts": [
     {
       "blogId": "haiproxy",
@@ -4565,6 +4565,39 @@
       "status": "live",
       "firstSeenAt": "2026-12-22T01:34:23.377Z",
       "updatedAt": "2026-12-22T01:34:23.377Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haiproxy",
+      "logNo": "224526192927",
+      "title": "구글 플레이 결제 환불 신청 방법! 48시간 기준과 환불 조건",
+      "excerpt": "구글 플레이스토어에서 실수로 유료 앱을 구매했거나 원치 않는 인앱 결제가 이루어졌다면 환불을 신청할 수 있습니다. 다만 모든 결제가 환불되는 것은 아니며, 구매한 상품의 종류와 결제 후 경과 시간, 환불 사유 등에 따라 승인 여부가 달라질 수 있는데요. 특히 앱이나 인앱 상품은 결제 후 48시간이 지났는지에 따라 환불 요청 방법이 달라질 수 있습니다. 오늘은 구글 플레이 결제 환불 신청 방법부터 환불 조건, 처리 기간, 정기 결제 취소 방법까지 알아보겠습니다. 구글 플레이 결제 환불 조건은 무엇일까요? 구글 플레이스토어에서 구매한 유료 앱, 게임, 인앱 상품 등은 구매 항목과 환불 정책에 따라 환불이 가능할 수 있습니다. 실",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjJfMjg3/MDAxNzk3OTAzNzAxNzUz.MVw8TsrpSs7KxooKXXCOdvJGN5SLJJrm_HJlYtdYDJwg.rX306ZljZw1XkSNGLMTTHRJ_JcS-wgsggs5RaLPnbjYg.PNG/%B1%B8%B1%DB_%C7%C3%B7%B9%C0%CC_%B0%E1%C1%A6_%C8%AF%BA%D2_%BD%C5%C3%BB_%B9%E6%B9%FD.png?type=w966",
+      "category": "★일상 TIP",
+      "tags": [
+        "구글플레이결제",
+        "구글플레이결제환불",
+        "구글플레이스토어환불",
+        "구글플레이환불방법",
+        "구글플레이환불조건",
+        "구글결제취소",
+        "구글결제취소하는법",
+        "구글플레이결제내역",
+        "구글플레이구독취소",
+        "앱결제환불",
+        "인앱결제환불",
+        "정기결제취소",
+        "구글정기결제취소",
+        "구글결제취소환불방법",
+        "구글결제취소내역",
+        "하이프록시",
+        "스마트폰결제"
+      ],
+      "publishedAt": "2026-12-22T01:44:33.000Z",
+      "sourceUrl": "https://blog.naver.com/haiproxy/224526192927",
+      "status": "live",
+      "firstSeenAt": "2026-12-22T23:53:06.211Z",
+      "updatedAt": "2026-12-22T23:53:06.211Z",
       "removedAt": null
     }
   ]

@@ -1,6 +1,6 @@
 {
   "blogId": "haionnet2020",
-  "updatedAt": "2026-12-22T01:34:22.413Z",
+  "updatedAt": "2026-12-22T23:53:05.170Z",
   "posts": [
     {
       "blogId": "haionnet2020",
@@ -4080,6 +4080,37 @@
       "status": "live",
       "firstSeenAt": "2026-12-17T22:52:21.401Z",
       "updatedAt": "2026-12-17T22:52:21.401Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haionnet2020",
+      "logNo": "224526580118",
+      "title": "아이폰 분실 기기 보호 설정 방법! 분실 전에 꼭 확인하세요",
+      "excerpt": "아이폰을 분실했을 때 다른 사람이 잠금화면 암호까지 알고 있다면 어떻게 될까요? 애플에서는 이러한 상황에 대비해 생체 인증과 추가적인 보안 절차를 적용하는 '도난당한 기기 보호' 기능을 제공하고 있습니다. 스마트폰에는 사진이나 연락처뿐만 아니라 금융 정보, 저장된 비밀번호 등 다양한 개인정보가 담겨 있는데요. 단순히 화면 잠금 암호를 설정하는 것만으로는 충분하지 않을 수 있습니다. 오늘은 아이폰 분실 기기 보호 기능이 무엇인지, 분실 전에 설정해야 하는 보안 기능과 실제 분실 시 대처 방법까지 알아보겠습니다. 아이폰 분실 기기 보호 기능이란 무엇일까요? 애플의 도난당한 기기 보호는 아이폰을 훔친 사람이",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjJfMTEy/MDAxNzk3OTIwMTE0Mjg3.F1H3koxv9VF-XxOuaT1Vti144sbxEFQC-OMqI7oyP08g.EiyWQ9zW-jUj1a3hu25j6eLXYMy4Cwxfv4efhUlPJWcg.PNG/%BE%C6%C0%CC%C6%F9_%BA%D0%BD%C7_%B1%E2%B1%E2_%BA%B8%C8%A3_%BC%B3%C1%A4_%BE%C8%B3%BB.png?type=w966",
+      "category": "★일상 꿀팁",
+      "tags": [
+        "아이폰분실기기보호",
+        "아이폰도난당한기기보호",
+        "아이폰분실대비",
+        "아이폰보안설정",
+        "아이폰나의찾기",
+        "아이폰분실",
+        "아이폰분실모드",
+        "아이폰분실대처법",
+        "아이폰설정",
+        "아이폰보안",
+        "아이폰개인정보보호",
+        "스마트폰보안",
+        "보안지연",
+        "개인정보보호",
+        "하이아이피"
+      ],
+      "publishedAt": "2026-12-22T06:15:52.000Z",
+      "sourceUrl": "https://blog.naver.com/haionnet2020/224526580118",
+      "status": "live",
+      "firstSeenAt": "2026-12-22T23:53:05.170Z",
+      "updatedAt": "2026-12-22T23:53:05.170Z",
       "removedAt": null
     }
   ]
