@@ -1,6 +1,6 @@
 {
   "blogId": "haiproxy",
-  "updatedAt": "2026-12-17T22:52:22.307Z",
+  "updatedAt": "2026-12-22T01:34:23.377Z",
   "posts": [
     {
       "blogId": "haiproxy",
@@ -4529,6 +4529,42 @@
       "status": "live",
       "firstSeenAt": "2026-12-17T22:52:22.307Z",
       "updatedAt": "2026-12-17T22:52:22.307Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haiproxy",
+      "logNo": "224525050667",
+      "title": "크롬 특정 사이트 접속 오류 해결법, 캐시와 쿠키 삭제하기",
+      "excerpt": "인터넷은 정상적으로 연결되어 있으는데 크롬에서 특정 웹사이트만 열리지 않는다면 브라우저에 저장된 캐시와 쿠키, 확장 프로그램, DNS 설정, 프록시 연결 상태 등을 확인해 봐야 합니다. 인터넷 연결 자체에 문제가 없어도 이러한 요소로 인해 사이트 연결 오류가 발생할 수 있는데요. 특시 네이버나 구글은 정상적으로 접속되지만 업무용 홈페이지, 쇼핑몰, 특정 커뮤니티만 열리지 않는다면 무작정 공유기를 재부팅하기보다 오류가 발생하는 범위부터 확인하는 것이 좋습니다. 오늘은 크롬 특정 사이트 접속 오류가 발생하는 원인과 단계별 해결 방법을 알아보겠습니다. 특정 사이트만 접속되지 않는 이유는 무엇일까요? 특정 웹사이트에 접",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjFfMjQg/MDAxNzk3ODI5MjM2ODAx.XxLpckqfSRGd8bP5ScVpjTQGmg2lASjd70REO7A8j1cg.Aw1I2mICGN-E32MQe3q0kGsqWQyZ4SbwCgbGI7-OT10g.PNG/%C5%A9%B7%D2_%BB%E7%C0%CC%C6%AE_%C1%A2%BC%D3_%BF%C0%B7%F9_%C7%D8%B0%E1%B9%FD.png?type=w966",
+      "category": "하이프록시",
+      "tags": [
+        "크롬특정사이트차단",
+        "크롬특정사이트접속오류",
+        "크롬사이트접속안됨",
+        "크롬접속오류",
+        "사이트연결오류",
+        "인터넷접속오류",
+        "크롬캐시삭제",
+        "크롬캐시삭제방법",
+        "dns오류",
+        "dns캐시삭제",
+        "dns캐시초기화",
+        "크롬시크릿모드",
+        "크롬확장프로그램",
+        "프록시연결오류",
+        "웹사이트접속오류",
+        "ssl인증서오류",
+        "프록시고정ip",
+        "하이프록시",
+        "웹사이트접속장애",
+        "크롬사이트차단"
+      ],
+      "publishedAt": "2026-12-21T05:04:45.000Z",
+      "sourceUrl": "https://blog.naver.com/haiproxy/224525050667",
+      "status": "live",
+      "firstSeenAt": "2026-12-22T01:34:23.377Z",
+      "updatedAt": "2026-12-22T01:34:23.377Z",
       "removedAt": null
     }
   ]

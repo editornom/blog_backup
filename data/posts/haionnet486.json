@@ -1,6 +1,6 @@
 {
   "blogId": "haionnet486",
-  "updatedAt": "2026-12-18T22:51:32.323Z",
+  "updatedAt": "2026-12-22T01:34:20.814Z",
   "posts": [
     {
       "blogId": "haionnet486",
@@ -4372,6 +4372,38 @@
       "status": "live",
       "firstSeenAt": "2026-12-18T22:51:32.323Z",
       "updatedAt": "2026-12-18T22:51:32.323Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haionnet486",
+      "logNo": "224525178784",
+      "title": "지금 당장 입주할 자리가 없다면? 하이온넷 코로케이션 65만원~",
+      "excerpt": "서버를 신규 도입하거나 기존 IDC센터에서 이전을 준비하고 있지만, 입주 가능한 공간이 부족해 고민하고 계신가요? 서버 운영을 위해서는 장비를 보관할 공간뿐만 아니라 충분한 전력과 냉각 설비, 네트워크 환경까지 확보해야 합니다. 하이온넷은 구로디지털단지 내 자체 전산세터 H-IDC의 3월 확장 OPEN을 준비하고 있습니다. 일반 서버부터 AI·딥러닝 등 고전력 서버까지 기업의 장비와 운영 환경에 맞는 코로케이션 서비스를 제공하고 있는데요. 서버 입주를 준비하는 기업이라면 비용부터 전력 공급, 기술지원 및 입주 절차까지 함께 확인해 보시기 바랍니다. 코로케이션이란?기업에서 이용하는 이유 코로케이션은 기업이 보유한 서버를 전",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjFfMjkg/MDAxNzk3ODM0MTk2ODgz.i8pWdwce29Od914Ri98OtB5o9y_sFDWJvI4TTQUe8dog.Kc_vQ7O6KbU4I50UoUSgfFx29LkhHquSrxq9qwrg2tYg.PNG/%C7%CF%C0%CC%BF%C2%B3%DD_%C4%DA%B7%CE%C4%C9%C0%CC%BC%C7_%BC%AD%B9%F6_%C7%C1%B7%CE%B8%F0%BC%C7.png?type=w966",
+      "category": "코로케이션/호스팅",
+      "tags": [
+        "코로케이션",
+        "서버코로케이션",
+        "고전력코로케이션",
+        "IDC센터",
+        "데이터센터",
+        "서버입주",
+        "서버이전",
+        "서버관리",
+        "GPU서버",
+        "AI서버",
+        "기업서버",
+        "서버랙",
+        "구로IDC",
+        "HIDC",
+        "IDC",
+        "하이온넷"
+      ],
+      "publishedAt": "2026-12-21T06:32:35.000Z",
+      "sourceUrl": "https://blog.naver.com/haionnet486/224525178784",
+      "status": "live",
+      "firstSeenAt": "2026-12-22T01:34:20.814Z",
+      "updatedAt": "2026-12-22T01:34:20.814Z",
       "removedAt": null
     }
   ]

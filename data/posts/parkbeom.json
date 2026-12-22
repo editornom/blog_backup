@@ -1,6 +1,6 @@
 {
   "blogId": "parkbeom",
-  "updatedAt": "2026-12-17T22:52:21.776Z",
+  "updatedAt": "2026-12-22T01:34:22.754Z",
   "posts": [
     {
       "blogId": "parkbeom",
@@ -4114,6 +4114,38 @@
       "status": "live",
       "firstSeenAt": "2026-12-17T22:52:21.776Z",
       "updatedAt": "2026-12-17T22:52:21.776Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "parkbeom",
+      "logNo": "224524783198",
+      "title": "와이파이 인터넷 연결안됨? 공유기부터 IP 설정까지 해결 방법 7가지",
+      "excerpt": "안녕하세요. 쿨아이피입니다. 스마트폰이나 노트북에 와이파이가 정상적으로 연결되어 있는데 인터넷 검색이 되지 않거나 동영상이 재생되지 않아 당황했던 경험이 있으신가요? 와이파이 인터넷 연결안됨 현상은 공유기 오류, 통신사 회선 장애, IP 주소 충돌, DNS 설정 문제 등 다양한 원인으로 발생할 수 있습니다. 와이파이에 연결되어 있다고 해서 인터넷까지 정상적으로 연결된 것은 아닙니다. 오늘은 와이파이 인터넷 연결 오류가 발생했을 때 누구나 쉽게 따라 할 수 있는 7가지 해결 방법을 알아보겠습니다. 와이파이를 껐다가 다시 연결해 보셨나요? 가장 먼저 확인해야 하는 것은 일시적인 네트워크 오류입니다. 스마트폰이나 노트북에",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjFfNzYg/MDAxNzk3ODE3NzM0Mzgx.lLvuXDhUdeuTCh9Us7Wcm2Z1yo2Xs22Kb6LZYD9Xv9gg.gPoj0e91NLZWMS8CduUIWRrOUwyNbhy4xwQU6LCvmYIg.PNG/%BF%CD%C0%CC%C6%C4%C0%CC_%BF%AC%B0%E1_%BF%C0%B7%F9_%C7%D8%B0%E1%B9%FD.png?type=w966",
+      "category": "일상",
+      "tags": [
+        "와이파이연결안될때",
+        "와이파이연결안됨",
+        "와이파이인터넷연결안됨",
+        "와이파이인터넷연결안됨해결",
+        "와이파이연결됐는데인터넷안됨",
+        "와이파이오류",
+        "와이파이연결문제",
+        "공유기오류",
+        "공유기재부팅",
+        "인터넷연결오류",
+        "IP주소충돌",
+        "DNS오류",
+        "인터넷장애",
+        "고정아이피",
+        "고정IP",
+        "쿨아이피"
+      ],
+      "publishedAt": "2026-12-21T01:52:54.000Z",
+      "sourceUrl": "https://blog.naver.com/parkbeom/224524783198",
+      "status": "live",
+      "firstSeenAt": "2026-12-22T01:34:22.754Z",
+      "updatedAt": "2026-12-22T01:34:22.754Z",
       "removedAt": null
     }
   ]

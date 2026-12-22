@@ -1,6 +1,6 @@
 {
   "blogId": "haion_yell",
-  "updatedAt": "2026-12-17T22:52:21.030Z",
+  "updatedAt": "2026-12-22T01:34:22.080Z",
   "posts": [
     {
       "blogId": "haion_yell",
@@ -4144,6 +4144,37 @@
       "status": "live",
       "firstSeenAt": "2026-12-17T22:52:21.030Z",
       "updatedAt": "2026-12-17T22:52:21.030Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haion_yell",
+      "logNo": "224524659196",
+      "title": "부킹닷컴 예약 사기 주의! 호텔 결제 요청 메시지 구별하는 법",
+      "excerpt": "안녕하세요. 해외VPN입니다. 연말연시 해외여행을 준비하면서 부킹닷컴을 통해 호텔이나 리조트를 예약하는 분들이 많으실 텐데요. 숙소 예약을 마친 뒤 호텔 측으로부터 결제 오류가 발생했다거나 카드 정보를 다시 등록해야 한다는 메시지를 받았다면 주의해야 합니다. 실제 숙박 예약 정보를 활용해 호텔 직원을 사칭하는 피싱 수법이 발생하고 있기 때문입니다. 예약한 호텔 이름과 숙박 일정이 정확하게 기재되어 있더라도 정삭적인 메시지라고 단정해서는 안됩니다. 오늘은 부킹닷컴 예약 사기 수법부터 정상적인 호텔 결제 요청 메시지를 구별하는 방법, 피해 발생 시 대처법까지 알아보겠습니다. 부킹닷컴 호텔 예약 사기란? 부킹닷컴 예",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjFfODYg/MDAxNzk3ODExNTU5MjU3.yRDP4WMyRMtDNzUgvDxjx1bLDO5g9ScFNYhpGjs77-wg.eNNz2b07IgF0d9tqju7--LzyszmT3MeNy2elvA7cEXwg.PNG/%BA%CE%C5%B7%B4%E5%C4%C4_%BF%B9%BE%E0_%BB%E7%B1%E2_%C1%D6%C0%C7_%BD%E6%B3%D7%C0%CF.png?type=w966",
+      "category": "일상꿀팁",
+      "tags": [
+        "부킹닷컴",
+        "부킹닷컴예약사기",
+        "부킹닷컴사기",
+        "부킹닷컴피싱",
+        "호텔예약사기",
+        "호텔결제사기",
+        "호텔예약",
+        "해외여행",
+        "해외여행사기",
+        "해외여행주의사항",
+        "스미싱",
+        "피싱사기",
+        "개인정보보호",
+        "해외vpn",
+        "하이온넷"
+      ],
+      "publishedAt": "2026-12-21T00:22:03.000Z",
+      "sourceUrl": "https://blog.naver.com/haion_yell/224524659196",
+      "status": "live",
+      "firstSeenAt": "2026-12-22T01:34:22.080Z",
+      "updatedAt": "2026-12-22T01:34:22.080Z",
       "removedAt": null
     }
   ]
