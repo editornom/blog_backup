@@ -1,6 +1,6 @@
 {
   "blogId": "kjcfree1234",
-  "updatedAt": "2026-12-22T01:34:23.667Z",
+  "updatedAt": "2026-12-23T23:45:17.611Z",
   "posts": [
     {
       "blogId": "kjcfree1234",
@@ -4622,6 +4622,37 @@
       "status": "live",
       "firstSeenAt": "2026-12-22T01:34:23.667Z",
       "updatedAt": "2026-12-22T01:34:23.667Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "kjcfree1234",
+      "logNo": "224528104451",
+      "title": "연말 매장 영업시간 등록법! 네이버 플레이스 휴무일 설정하기",
+      "excerpt": "연말연시를 맞아 매장 영업시간이 달라진다면 네이버 스마트플레이스에서 임시 휴무일과 임시 영업시간을 등록해 보세요. 기존 영업시간을 변경하지 않도고 특정 날짜에만 달라지는 운영 일정을 고객에게 안내할 수 있습니다. 특히 올해 크리스마스인 12월 25일과 2027년 1월 1일 신정은 모두 금요일인데요. 연말 행사나 직원 휴가 등으로 단축 영업을 하거나 휴무를 계획하고 있다면 방문 고객이 헛걸음하지 않도록 미리 정보를 수정하는 것이 좋습니다. 오늘은 연말 매장 영업시간 등록 방법부터 네이버 플레이스 휴무일 설정, 구글 비즈니스 프로필 관리 방법 까지 알아보겠습니다. 연말 매장 영업시간 등록은 왜 중요할까요? 고객들은 음식점",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjNfMTE1/MDAxNzk4MDEwMjM0MDI0.XjFgWOeCGIDGTTnXOsbmOXBPxQeHqmao6nVtO4ZbmxYg.IuTgu9bvz1iF9KRNsWq3ng53GSnBQMxjK3EAyXOQY7Yg.PNG/%BF%AC%B8%BB_%B8%C5%C0%E5_%BF%B5%BE%F7%BD%C3%B0%A3_%BC%B3%C1%A4_%BE%C8%B3%BB.png?type=w966",
+      "category": "하이온애드",
+      "tags": [
+        "연말매장영업시간등록",
+        "네이버플레이스영업시간변경하기",
+        "네이버플레이스영업시간",
+        "네이버플레이스",
+        "네이버플레이스휴무등록방법",
+        "네이버플레이스휴무설정방법",
+        "연말연시매장운영시간",
+        "연말영업시간",
+        "크리스마스휴무",
+        "신정휴무",
+        "임시휴무일",
+        "단축영업",
+        "구글비즈니스영업시간",
+        "구글비즈니스휴일설정",
+        "네이버플레이스영업시간단축방법"
+      ],
+      "publishedAt": "2026-12-23T07:23:54.000Z",
+      "sourceUrl": "https://blog.naver.com/kjcfree1234/224528104451",
+      "status": "live",
+      "firstSeenAt": "2026-12-23T23:45:17.611Z",
+      "updatedAt": "2026-12-23T23:45:17.611Z",
       "removedAt": null
     }
   ]

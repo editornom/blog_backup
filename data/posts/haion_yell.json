@@ -1,6 +1,6 @@
 {
   "blogId": "haion_yell",
-  "updatedAt": "2026-12-22T01:34:22.080Z",
+  "updatedAt": "2026-12-23T23:45:16.083Z",
   "posts": [
     {
       "blogId": "haion_yell",
@@ -4175,6 +4175,38 @@
       "status": "live",
       "firstSeenAt": "2026-12-22T01:34:22.080Z",
       "updatedAt": "2026-12-22T01:34:22.080Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haion_yell",
+      "logNo": "224527927622",
+      "title": "구글 번역 실시간 통역 사용법! 이어폰으로 외국어 번역하기",
+      "excerpt": "이제 해외여행이나 출장 중 외국어를 듣고 이해하기 위해 별도의 통역기를 구매하지 않아도 됩니다. 구글번역 실시간 통역 기능을 이용하면 스마트폰과 평소 사용하는 이어폰만으로 상대방의 말을 한국어 음성으로 들을 수 있는데요. 구글은 2026년 3월 iOS까지 이어폰 실시간 통역 기능을 확대했으며, 12월에는 Gemini 4 Live Translate를 통해 안드로이드와 iOS용 구글 번역 앱의 음성 통역 기술을 한층 강화했습니다. 해외여행 중 현지인과 대화하거나 공항 안내 방송을 듣는 상황에서 유용하게 활용할 수 있는 구글 번역 사용법과 주의사항을 알아보겠습니다. 구글 번역 실시간 통역은 어떤 기능인가요? 기존에는 외국어를 번역하려면 직접 문",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjNfMjk1/MDAxNzk4MDAzMTkzMDQ3.VPeTLrsBMgdloEkVFzuuByN_-rbPxXI9I37Obt0w8mEg.9RyFKPQgvi9F9lAl3JLnLrM1ym7BcT6qL_JnP8s0Xd0g.PNG/%C0%CE%C5%CD%B3%DD_%BE%F8%C0%CC_%B0%A1%B4%C9%C7%D1_%B1%B8%B1%DB_%B9%F8%BF%AA_%BD%C7%BD%C3%B0%A3_%C5%EB%BF%AA.png?type=w966",
+      "category": "하이IP 해외VPN",
+      "tags": [
+        "구글번역",
+        "구글번역실시간통역",
+        "구글번역사용법",
+        "구글실시간번역",
+        "실시간통역",
+        "실시간번역",
+        "이어폰실시간통역",
+        "이어폰통역",
+        "ai번역",
+        "ai음성번역",
+        "해외여행번역앱",
+        "해외여행준비물",
+        "해외출장",
+        "제미나이",
+        "오프라인번역",
+        "해외vpn"
+      ],
+      "publishedAt": "2026-12-23T05:23:13.000Z",
+      "sourceUrl": "https://blog.naver.com/haion_yell/224527927622",
+      "status": "live",
+      "firstSeenAt": "2026-12-23T23:45:16.083Z",
+      "updatedAt": "2026-12-23T23:45:16.083Z",
       "removedAt": null
     }
   ]

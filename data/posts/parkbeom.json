@@ -1,6 +1,6 @@
 {
   "blogId": "parkbeom",
-  "updatedAt": "2026-12-22T01:34:22.754Z",
+  "updatedAt": "2026-12-23T23:45:16.826Z",
   "posts": [
     {
       "blogId": "parkbeom",
@@ -4146,6 +4146,37 @@
       "status": "live",
       "firstSeenAt": "2026-12-22T01:34:22.754Z",
       "updatedAt": "2026-12-22T01:34:22.754Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "parkbeom",
+      "logNo": "224527995596",
+      "title": "아이폰 사진 저장 공간 정리! 용량 부족 해결하는 6가지 방법",
+      "excerpt": "아이폰 저장 공간 부족으로 사진 촬영이나 앱 업데이트에 어려움을 겪고 있다면, 사진과 동영상이 차지하는 용량부터 확인해 보세요. 중복 사진을 정리하거나 iCloud의 저장 공간 최적화 기능을 활용하면 소중한 사진을 무작정 삭제하지 않고도 기기의 여유 공간을 확보할 수 있습니다. 특히 고화질 사진과 4K 동영상을 자주 촬영하는 사용자라면 평소 저장 공간을 관리하는 습관이 중요한데요. 오늘은 아이폰 사진 저장 공간 정리 방법부터 앞으로 촬영할 사진의 용량을 줄이는 설정까지 알아보겠습니다. 아이폰 사진 저장 공간을 어디에서 확인할까요? 먼저 사진과 동영상이 전체 저장 공간에서 얼마나 많은 비중을 차지하는지 확인해야 합니다",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjNfMjQ4/MDAxNzk4MDA1OTg3MTgw.q_dWg1F2Pub8f8uHUBl1_g-0_dBD-5cqnRgMdN7monkg.ZXDbPQBEhe0qXyd0fEY11eWbMdr7QuyPSZ0RNZV5L60g.PNG/%BE%C6%C0%CC%C6%F9_%BB%E7%C1%F8_%C0%FA%C0%E5_%B0%F8%B0%A3_%C1%A4%B8%AE_%B9%E6%B9%FD.png?type=w966",
+      "category": "쿨아이피",
+      "tags": [
+        "아이폰사진용량줄이기",
+        "아이폰사진저장공간정리",
+        "아이폰사진저장안됨",
+        "아이폰저장공간부족",
+        "아이폰저장공간늘리기",
+        "아이폰용량정리",
+        "아이폰중복사진삭제",
+        "아이폰사진정리",
+        "아이클라우드",
+        "아이클라우드저장공간",
+        "icloud",
+        "icloud저장공간",
+        "아이클라우드최적화",
+        "아이폰동영상용량",
+        "아이폰사용법"
+      ],
+      "publishedAt": "2026-12-23T06:12:32.000Z",
+      "sourceUrl": "https://blog.naver.com/parkbeom/224527995596",
+      "status": "live",
+      "firstSeenAt": "2026-12-23T23:45:16.826Z",
+      "updatedAt": "2026-12-23T23:45:16.826Z",
       "removedAt": null
     }
   ]
