@@ -1,6 +1,6 @@
 {
   "blogId": "haionnet486",
-  "updatedAt": "2026-12-23T23:45:15.078Z",
+  "updatedAt": "2026-12-24T23:33:35.207Z",
   "posts": [
     {
       "blogId": "haionnet486",
@@ -4462,6 +4462,37 @@
       "status": "live",
       "firstSeenAt": "2026-12-23T23:45:15.078Z",
       "updatedAt": "2026-12-23T23:45:15.078Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haionnet486",
+      "logNo": "224528979865",
+      "title": "인천공항 자회사 랜섬웨어 감염, 개인정보 유출 가능성과 피해 범위는?",
+      "excerpt": "인천국제공항공사의 자회사인 인천국제공항보안의 업무용 서버가 랜섬웨어에 감염되면서 전·현직 임직원의 개인정보 유출 가능성이 제기됐습니다. 주민등록번호와 연락처뿐만 아니라 급여, 인사기록, 가족관계 등 다양한 정보가 유출 우려 대상에 포함됐는데요. 다만 인천국제공항공사는 이번 사고가 자회사의 내부 업무 시스템에서 발생했으며, 여객 피해나 공항 운영에 미치는 영향은 없다고 밝혔습니다. 이번 인천공항 랜섬웨어 사고는 어떻게 발생했으며, 개인정보 유출 가능성과 피해 범위는 어디까지일까요? 기업에서 주의해야 할 보안 관리 방법까지 함께 알아보겠습니다. 인천공항 자회사 랜섬웨어 감염, 무슨 일이 발생했을까요? 지난 1",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjRfMjI3/MDAxNzk4MDc0OTg2NDQ3.or4igEC8QQjQAAi9rZjDIKyVn62Ii9iGnWzVOmEtvWog.XU5rv8Tz911cw8XKP656VFt2RQBm5xBoK5H3s3ZhSJcg.PNG/%C0%CE%C3%B5%B0%F8%C7%D7_%C0%DA%C8%B8%BB%E7_%B7%A3%BC%B6%BF%FE%BE%EE_%B0%E6%B0%ED.png?type=w966",
+      "category": "일상",
+      "tags": [
+        "인천공항랜섬웨어",
+        "인천공항자회사",
+        "인천공항해킹",
+        "인천국제공항보안",
+        "인천공항시설관리",
+        "개인정보유출",
+        "랜섬웨어",
+        "랜섬웨어감염",
+        "랜섬웨어예방",
+        "사이버공격",
+        "기업보안",
+        "네트워크보안",
+        "정보보안",
+        "UTM",
+        "하이온넷"
+      ],
+      "publishedAt": "2026-12-24T01:19:16.000Z",
+      "sourceUrl": "https://blog.naver.com/haionnet486/224528979865",
+      "status": "live",
+      "firstSeenAt": "2026-12-24T23:33:35.207Z",
+      "updatedAt": "2026-12-24T23:33:35.207Z",
       "removedAt": null
     }
   ]

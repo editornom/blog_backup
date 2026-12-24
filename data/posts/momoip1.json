@@ -1,6 +1,6 @@
 {
   "blogId": "momoip1",
-  "updatedAt": "2026-12-22T23:53:05.868Z",
+  "updatedAt": "2026-12-24T23:33:37.220Z",
   "posts": [
     {
       "blogId": "momoip1",
@@ -4072,6 +4072,37 @@
       "status": "live",
       "firstSeenAt": "2026-12-22T23:53:05.868Z",
       "updatedAt": "2026-12-22T23:53:05.868Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "momoip1",
+      "logNo": "224529255877",
+      "title": "스팀 다운로드 오류 해결법! 속도가 느릴 때 확인할 설정",
+      "excerpt": "스팀 다운로드 오류가 발생하거나 게임 설치 속도가 평소보다 느려졌다면 다운로드 캐시, 다운로드 지역, 속도 제한 설정을 우선 확인해 보는 것이 좋습니다. 인터넷 연결에 문제가 없더라도 스팀 서버의 혼잡이나 저장장치의 처리 속도, 프로그램 설정 등에 따라 다운로드가 지연될 수 있는데요. 특히 최근 출시되는 PC 게임은 설치 용량이 큰 경우가 많아 다운로드 속도가 조금만 느려져도 대기 시간이 크게 늘어날 수 있습니다. 오늘은 스팀 다운로드 오류가 발생하는 원인부터 속도가 느릴 때 적용할 수 있는 해결 방법까지 알아보겠습니다. 스팀 다운로드 오류는 왜 발생할까요? 스팀은 전 세계에 분산된 콘텐츠 서버를 통해 게임 설치 파일",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjRfMjg1/MDAxNzk4MDg2NzQzNzQ4.EbEPX1nLoCJKESc6i46iqfqegF-unFMklg1jWe_s8nEg.cPSrHu4y0j1kcCmhwnrGV2OUKVoB1pSGy8-xbyzBBjgg.PNG/%BD%BA%C6%C0_%B4%D9%BF%EE%B7%CE%B5%E5_%BF%C0%B7%F9_%C7%D8%B0%E1_%B0%A1%C0%CC%B5%E5.png?type=w966",
+      "category": "일상팁",
+      "tags": [
+        "스팀다운로드오류",
+        "스팀다운로드",
+        "스팀다운로드속도",
+        "스팀다운로드느릴때",
+        "스팀다운로드캐시",
+        "스팀다운로드지역",
+        "스팀다운로드속도제한",
+        "스팀다운로드멈춤",
+        "스팀게임",
+        "스팀오류",
+        "게임다운로드",
+        "인터넷속도",
+        "게임설치오류",
+        "모모아이피",
+        "고정IP"
+      ],
+      "publishedAt": "2026-12-24T04:43:44.000Z",
+      "sourceUrl": "https://blog.naver.com/momoip1/224529255877",
+      "status": "live",
+      "firstSeenAt": "2026-12-24T23:33:37.220Z",
+      "updatedAt": "2026-12-24T23:33:37.220Z",
       "removedAt": null
     }
   ]
