@@ -1,6 +1,6 @@
 {
   "blogId": "haionnet2020",
-  "updatedAt": "2026-12-24T23:33:36.588Z",
+  "updatedAt": "2026-12-29T02:30:06.650Z",
   "posts": [
     {
       "blogId": "haionnet2020",
@@ -4142,6 +4142,39 @@
       "status": "live",
       "firstSeenAt": "2026-12-24T23:33:36.588Z",
       "updatedAt": "2026-12-24T23:33:36.588Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haionnet2020",
+      "logNo": "224533805856",
+      "title": "공공 와이파이 사용해도 안전할까? 개인정보 보호 방법",
+      "excerpt": "카페나 지하철, 공항 등 무료로 제공하는 공공 와이파이는 모바일 데이터를 절약할 수 있어 편리합니다. 최근에는 대부분의 웹사이트가 암호화 통신을 지원하기 때문에 공공 와이파이를 사용한다고 해서 무조건 개인정보가 유출되는 것은 아닌데요. 다만 불특정 다수가 이용하는 네트워크인 만큼 가짜 와이파이 접속, 암호화되지 않은 데이터 전송, 피싱 사이트 등으로 인한 보안 위험은 여전히 존재합니다. 오늘은 공공 와이파이 보안 위험성과 개인정보 보호 방법, 스마트폰에서 미리 설정해 주면 좋은 보안 기능까지 알아보겠습니다. 공공 와이파이 사용해도 안전할까요? 공공 와이파이는 여러 사람이 함께 사용하는 무선 인터넷 환경입니다.",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjhfMTc2/MDAxNzk4NDMxOTk0MTM3._RtJVS5gQx-s_n5nfHGz6spf6Te_ETrrPRA_CVjoHAsg.wou7h7SOZIaa5MV_xnkgcFwF0mvlkQbDfVsz5wgyyqsg.PNG/%C4%AB%C6%E4_%B9%AB%B7%E1_%BF%CD%C0%CC%C6%C4%C0%CC_%BA%B8%BE%C8_%B0%A1%C0%CC%B5%E5.png?type=w966",
+      "category": "★일상 꿀팁",
+      "tags": [
+        "공공와이파이",
+        "공공와이파이보안",
+        "공공와이파이해킹",
+        "무료와이파이",
+        "와이파이보안",
+        "와이파이해킹",
+        "개인정보보호",
+        "개인정보보호방법",
+        "개인정보유출",
+        "스마트폰보안",
+        "인터넷보안",
+        "와이파이자동연결",
+        "아이폰와이파이자동연결끄기",
+        "갤럭시와이파이자동연결해지",
+        "와이파이vpn",
+        "해외vpn",
+        "하이아이피"
+      ],
+      "publishedAt": "2026-12-28T04:58:00.000Z",
+      "sourceUrl": "https://blog.naver.com/haionnet2020/224533805856",
+      "status": "live",
+      "firstSeenAt": "2026-12-29T02:30:06.650Z",
+      "updatedAt": "2026-12-29T02:30:06.650Z",
       "removedAt": null
     }
   ]
