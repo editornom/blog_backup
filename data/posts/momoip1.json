@@ -1,6 +1,6 @@
 {
   "blogId": "momoip1",
-  "updatedAt": "2026-12-24T23:33:37.220Z",
+  "updatedAt": "2026-12-30T00:47:48.106Z",
   "posts": [
     {
       "blogId": "momoip1",
@@ -4103,6 +4103,38 @@
       "status": "live",
       "firstSeenAt": "2026-12-24T23:33:37.220Z",
       "updatedAt": "2026-12-24T23:33:37.220Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "momoip1",
+      "logNo": "224535315176",
+      "title": "2027년 새해 인사 문자 스미싱, 문자 사기 유형과 예방법",
+      "excerpt": "2027년 새해를 앞두고 가족, 친구, 직장 동료에게 새해 인사 문자를 보내는 분들이 많으실 텐데요. 이처럼 문자 메시지 이용이 늘어나는 연말연시에는 새해 인사, 모바일 연하장, 선물 배송 등을 사칭한 스미싱에 주의해야 합니다. 새해 인사 문자 스미싱은 친숙한 메시지를 통해 악성 링크 접속이나 개인정보 입력, 악성 앱 설치 등을 유도하는 문자 사기입니다. 평소 알고 지내던 사람의 이름으로 문자가 도착하더라도 무조건 안심해서는 안 되는데요. 오늘은 2027년 새해를 맞아 주의해야 할 문자 사기 유형부터 스미싱 구별 방법, 피해 발생 시 대처 방법까지 알아보겠습니다. 새해 인사 문자 스미싱이란 무엇일까요? 스미싱(Smishing)은 문",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjlfMjYg/MDAxNzk4NTE3NjYzMzk1.IPYWwOk9ZTsBdRWatODDX_g70AOyv9qJK9zymJUGXuMg.SBluM6neFrClXqa7J_Tbv7va586qcQ9rK-CSdf1Yg5kg.PNG/2027%B3%E2_%BB%F5%C7%D8_%B9%AE%C0%DA_%BD%BA%B9%CC%BD%CC_%C1%D6%C0%C7.png?type=w966",
+      "category": "IT/테크",
+      "tags": [
+        "새해인사문자스미싱",
+        "2027년새해",
+        "새해인사문자",
+        "새해문자사기",
+        "스미싱",
+        "스미싱문자",
+        "스미싱예방",
+        "스미싱신고",
+        "스미싱링크클릭",
+        "개인정보보호",
+        "문자사기",
+        "스마트폰보안",
+        "보호나라",
+        "모모아이피",
+        "kt고정ip",
+        "새해인사문자사기"
+      ],
+      "publishedAt": "2026-12-29T05:17:20.000Z",
+      "sourceUrl": "https://blog.naver.com/momoip1/224535315176",
+      "status": "live",
+      "firstSeenAt": "2026-12-30T00:47:48.106Z",
+      "updatedAt": "2026-12-30T00:47:48.106Z",
       "removedAt": null
     }
   ]

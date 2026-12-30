@@ -1,6 +1,6 @@
 {
   "blogId": "haiproxy",
-  "updatedAt": "2026-12-22T23:53:06.211Z",
+  "updatedAt": "2026-12-30T00:47:48.408Z",
   "posts": [
     {
       "blogId": "haiproxy",
@@ -4598,6 +4598,39 @@
       "status": "live",
       "firstSeenAt": "2026-12-22T23:53:06.211Z",
       "updatedAt": "2026-12-22T23:53:06.211Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haiproxy",
+      "logNo": "224535418855",
+      "title": "크롬 시크릿 모드 사용법, 인터넷 방문 기록 정말 안남을까?",
+      "excerpt": "크롬 시크릿 모드를 사용하면 인터넷 방문 기록이나 검색 기록이 크롬 브라우저에 남는 것을 제한할 수 있습니다. 하지만 인터넷에서 발생하는 모든 활동이 사라지거나 개인정보가 완전히 보호되는 것은 아닌데요. 공용 컴퓨터를 사용하거나 개인적인 정보를 검색할 때, 또는 기존 로그인 정보의 영향을 받지 않고 웹사이트를 확인하고 싶을 때 시크릿 모드를 활용하는 분들이 많습니다. 오늘은 PC와 스마트폰에서 크롬 시크릿 모드를 사용하는 방법부터 인터넷 방문 기록, IP 주소 노출 여부와 사용 시 주의해야 할 사항까지 알아보겠습니다. 크롬 시크릿 모드란 무엇일까요? 크롬 시크릿 모드는 일반적인 인터넷 사용 환경과 분리된 상태에서 웹",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMjlfMjc4/MDAxNzk4NTI0NTQ0NTk4.dcGEwcsWK4_tVlfcsCf-UpJtZXcFpNJby5RiEgVYBKog.ODeerk0eo645XjsVUo-DjXjEXf2ZI0cPHy7tYBTY6lgg.PNG/%C5%A9%B7%D2_%BD%C3%C5%A9%B8%B4_%B8%F0%B5%E5_%BB%E7%BF%EB%B9%FD.png?type=w966",
+      "category": "★일상 TIP",
+      "tags": [
+        "크롬시크릿모드",
+        "시크릿모드",
+        "시크릿모드사용법",
+        "시크릿모드기록",
+        "시크릿모드단축키",
+        "시크릿모드ip",
+        "크롬사용법",
+        "구글크롬",
+        "모바일시크릿모드",
+        "인터넷방문기록",
+        "인터넷검색기록",
+        "개인정보보호",
+        "IP주소",
+        "프록시고정IP",
+        "하이프록시",
+        "크롬시크릿모드기록",
+        "크롬시크릿모드뜻"
+      ],
+      "publishedAt": "2026-12-29T06:32:31.000Z",
+      "sourceUrl": "https://blog.naver.com/haiproxy/224535418855",
+      "status": "live",
+      "firstSeenAt": "2026-12-30T00:47:48.408Z",
+      "updatedAt": "2026-12-30T00:47:48.408Z",
       "removedAt": null
     }
   ]
