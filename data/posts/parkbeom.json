@@ -1,6 +1,6 @@
 {
   "blogId": "parkbeom",
-  "updatedAt": "2026-12-29T02:30:06.992Z",
+  "updatedAt": "2026-12-31T00:29:37.509Z",
   "posts": [
     {
       "blogId": "parkbeom",
@@ -4210,6 +4210,37 @@
       "status": "live",
       "firstSeenAt": "2026-12-29T02:30:06.992Z",
       "updatedAt": "2026-12-29T02:30:06.992Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "parkbeom",
+      "logNo": "224536425341",
+      "title": "공유기 재부팅하면 IP주소가 바뀔까? 인터넷 IP 변경 방법",
+      "excerpt": "공유기 재부팅을 하면 인터넷 IP 주소가 바뀔 수 있지만, 반드시 변경되는 것은 아닙니다. 이용 중인 인터넷 통신사의 IP 할당 방식과 공유기 설정, 기존 IP 주소의 할당 기간 등에 따라 재부팅 이후에도 동일한 IP 주소가 유지될 수 있는데요. 인터넷 IP 변경을 위해 공유기 전원을 여러 번 껐다 켜거나 컴퓨터의 네트워크 설정을 변경하는 분들도 있습니다. 하지만 변경하려는 IP의 종류에 따라 적절한 방법이 다르다는 사실을 알아두어야 합니다. 오늘은 공유기 재부팅과 IP 변경의 관계부터 IP 주소가 바뀌지 않는 이유, 인터넷 IP 변경 방법까지 알아보겠습니다. 공인 IP와 사설 IP는 무엇이 다를까요? IP 주소는 네트워크에 연결된 장치를",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMzBfMTYg/MDAxNzk4NTk0MjY5MTU2.LMcFsOA2sHqDYS8h_MGbTTZ_FuQAMebko_CIHZ_Pg04g.m_yfPjJZlEpKFQWdZvNPIBXnqY20lvoUiQL931M19HEg.PNG/%B0%F8%C0%AF%B1%E2_%C0%E7%BA%CE%C6%C3%B0%FA_IP_%BA%AF%B0%E6_%B9%E6%B9%FD.png?type=w966",
+      "category": "일상",
+      "tags": [
+        "공유기",
+        "공유기재부팅",
+        "ip변경",
+        "인터넷ip변경",
+        "인터넷ip변경방법",
+        "공유기ip변경",
+        "ip주소변경",
+        "ip주소확인",
+        "공인ip",
+        "사설ip",
+        "고정ip",
+        "DHCP",
+        "컴퓨터IP변경",
+        "VPN",
+        "쿨아이피"
+      ],
+      "publishedAt": "2026-12-30T02:04:18.000Z",
+      "sourceUrl": "https://blog.naver.com/parkbeom/224536425341",
+      "status": "live",
+      "firstSeenAt": "2026-12-31T00:29:37.509Z",
+      "updatedAt": "2026-12-31T00:29:37.509Z",
       "removedAt": null
     }
   ]

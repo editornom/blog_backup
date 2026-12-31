@@ -1,6 +1,6 @@
 {
   "blogId": "haiproxy",
-  "updatedAt": "2026-12-30T00:47:48.408Z",
+  "updatedAt": "2026-12-31T00:29:38.108Z",
   "posts": [
     {
       "blogId": "haiproxy",
@@ -4631,6 +4631,40 @@
       "status": "live",
       "firstSeenAt": "2026-12-30T00:47:48.408Z",
       "updatedAt": "2026-12-30T00:47:48.408Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haiproxy",
+      "logNo": "224536632671",
+      "title": "인터넷 쿠키 및 캐시 삭제, 크롬·엣지에서 간편하게 정리하는 법",
+      "excerpt": "인터넷을 사용하다 보면 웹페이지가 제대로 표시되지 않거나 로그인이 반복적으로 풀리고, 변경된 홈페이지 내용이 이전 화면으로 나타나는 경우가 있습니다. 이럴 때 시도할 수 있는 해결 방법 중 하나가 인터넷 쿠키 및 캐시 삭제인데요. 쿠키와 캐시는 인터넷을 더욱 편리하게 이용할 수 있도록 도와주는 데이터지만, 오래된 정보가 남아 있으면 웹페이지 오류의 원인이 되기도 합니다. 오늘은 쿠키와 캐시의 차이부터 크롬과 엣지에서 삭제하는 방법, 삭제 전 알아두어야 할 주의 사항까지 살펴보겠습니다. 인터넷 쿠키와 캐시는 어떤 차이가 있을까요? 쿠키(Cookie)는 웹사이트가 사용자의 브라우저에 저장하는 작은 데이터입니다. 로그인 상",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMzBfMTE2/MDAxNzk4NjAzNzMyMjE3.HmgJ0djqAuEAzKXwNvbDK97FwxlDSrgRTD73w4skpkog.4o1xCxIwidICAucFXo3IXIG8SKPZlpsSdfqRRwtIe3Eg.PNG/%C5%A9%B7%D2%26middot%3B%BF%A7%C1%F6_%C4%ED%C5%B0%BF%CD_%C4%B3%BD%C3_%C1%A4%B8%AE.png?type=w966",
+      "category": "★일상 TIP",
+      "tags": [
+        "인터넷쿠키및캐시삭제",
+        "쿠키삭제방법",
+        "쿠키삭제",
+        "캐시삭제방법",
+        "캐시삭제",
+        "크롬쿠키삭제",
+        "크롬캐시삭제",
+        "엣지쿠키삭제",
+        "엣지캐시삭제",
+        "인터넷사용기록삭제",
+        "쿠키와캐시차이",
+        "쿠키와캐시삭제방법",
+        "브라우저설정",
+        "웹페이지오류",
+        "인터넷설정",
+        "ip주소",
+        "프록시고정ip",
+        "하이프록시"
+      ],
+      "publishedAt": "2026-12-30T04:44:20.000Z",
+      "sourceUrl": "https://blog.naver.com/haiproxy/224536632671",
+      "status": "live",
+      "firstSeenAt": "2026-12-31T00:29:38.108Z",
+      "updatedAt": "2026-12-31T00:29:38.108Z",
       "removedAt": null
     }
   ]

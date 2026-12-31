@@ -1,6 +1,6 @@
 {
   "blogId": "haionnet2020",
-  "updatedAt": "2026-12-29T02:30:06.650Z",
+  "updatedAt": "2026-12-31T00:29:37.202Z",
   "posts": [
     {
       "blogId": "haionnet2020",
@@ -4175,6 +4175,38 @@
       "status": "live",
       "firstSeenAt": "2026-12-29T02:30:06.650Z",
       "updatedAt": "2026-12-29T02:30:06.650Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haionnet2020",
+      "logNo": "224536361049",
+      "title": "IP 주소 확인방법, PC와 스마트폰에서 내 IP 찾는 법",
+      "excerpt": "PC와 스마트폰에서 내 IP 주소를 확인하려면 인터넷 검색창을 이용하거나 기기의 네트워크 설정에 접속하면 됩니다. 별도의 프로그램을 설치하지 않아도 확인할 수 있는데요. 다만 확인하는 방법에 따라 서로 다른 IP 주소가 나타날 수 있습니다. 이는 인터넷에 접속할 때 사용하는 공인 IP와 내부 네트워크에서 사용하는 사설 IP가 다르기 때문입니다. 원격 접속, 인터넷 오류 해결, 네트워크 설정 등을 위해서는 목적에 맞는 IP 주소를 확인하는 것이 중요합니다. 오늘은 IP 주소 확인방법부터 윈도우, 맥북, 갤럭시, 아이폰에서 각각 확인하는 방법까지 알아보겠습니다. IP 주소란 무엇일까요? IP 주소는 Internet Protocol Address의 약자로",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMzBfMjUz/MDAxNzk4NTkwNzIwMjky.7bdO1dX19Wmn4RiqU7ZYIVsgmr9dYX2mXald2jxxMvgg.o7BpPm3PkrMAWTlKMlvrxTsMGg6R8l8qsyrX7UFS8nog.PNG/PC%BF%CD_%BD%BA%B8%B6%C6%AE%C6%F9_IP_%C1%D6%BC%D2_%C8%AE%C0%CE%B9%FD.png?type=w966",
+      "category": "★일상 꿀팁",
+      "tags": [
+        "ip주소확인",
+        "ip주소확인방법",
+        "내ip주소확인",
+        "아이피주소확인",
+        "내아이피확인",
+        "pcip주소확인",
+        "스마트폰ip주소",
+        "스마트폰ip주소확인",
+        "갤럭시ip주소확인",
+        "아이폰ip주소확인",
+        "맥북ip주소확인",
+        "공인ip",
+        "사설ip",
+        "고정ip",
+        "유동ip",
+        "하이아이피"
+      ],
+      "publishedAt": "2026-12-30T01:19:15.000Z",
+      "sourceUrl": "https://blog.naver.com/haionnet2020/224536361049",
+      "status": "live",
+      "firstSeenAt": "2026-12-31T00:29:37.202Z",
+      "updatedAt": "2026-12-31T00:29:37.202Z",
       "removedAt": null
     }
   ]

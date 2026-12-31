@@ -1,6 +1,6 @@
 {
   "blogId": "haionnet486",
-  "updatedAt": "2026-12-29T02:30:04.939Z",
+  "updatedAt": "2026-12-31T00:29:35.716Z",
   "posts": [
     {
       "blogId": "haionnet486",
@@ -4558,6 +4558,38 @@
       "status": "live",
       "firstSeenAt": "2026-12-29T02:30:04.939Z",
       "updatedAt": "2026-12-29T02:30:04.939Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "haionnet486",
+      "logNo": "224536831767",
+      "title": "CES 2027 일정과 주요 참가 기업, 주목해야 할 기술은?",
+      "excerpt": "CES 2027이 미국 현지 시간으로 2027년 1월 6일부터 9일까지 라스베이거스에서 개최됩니다. 세계 최대 규모의 기술 전시회 중 하나인 CES에서는 인공지능(AI), 로봇, 자율주행, 스마트홈 등 앞으로의 산업과 일상을 변화시킬 다양한 기술을 만나볼 수 있는데요. 특히 이번 전시회는 CES 개최 60주년을 맞이한다는 점에도 의미가 있습니다. 삼성전자와 엔디비아를 비롯한 글로벌 기업들의 기술 발표에도 관심이 집중되고 있습니다. 오늘은 CES 2027 일정부터 주요 참가 기업과 주목해야 할 미래 기술 트렌드까지 알아보겠습니다. CES 2027은 어떤 행사일까요? CES는 Consumer Electronics Show의 약자로, 미국 소비자기술협회(CTA)가 주관하는 글",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMzBfMTYg/MDAxNzk4NjEyMDE4MjIx.fnBoygv0GOnfnm448_CcUU48ZUPeG2geQZof7vvEQCEg.nhbzdgFpMt86HpLamt7fR94uPk7HJILR3YNJ7bRJC5Ug.PNG/CES_2027_%C1%D6%BF%E4_%B1%E2%BC%FA%B0%FA_%C2%FC%B0%A1_%B1%E2%BE%F7.png?type=w966",
+      "category": "IT관련 정보글",
+      "tags": [
+        "ces2027",
+        "ces2027일정",
+        "ces2027참가기업",
+        "ces",
+        "국제전자제품박람회",
+        "국제전자제품박람회CES",
+        "2027it트렌드",
+        "미래기술",
+        "인공지능",
+        "피지컬ai",
+        "에이전틱ai",
+        "휴머노이드로봇",
+        "자율주행",
+        "ai데이터센터",
+        "고전력코로케이션",
+        "하이온넷"
+      ],
+      "publishedAt": "2026-12-30T07:07:19.000Z",
+      "sourceUrl": "https://blog.naver.com/haionnet486/224536831767",
+      "status": "live",
+      "firstSeenAt": "2026-12-31T00:29:35.716Z",
+      "updatedAt": "2026-12-31T00:29:35.716Z",
       "removedAt": null
     }
   ]
