@@ -1,6 +1,6 @@
 {
   "blogId": "momoip1",
-  "updatedAt": "2026-12-30T00:47:48.106Z",
+  "updatedAt": "2027-01-01T00:47:21.479Z",
   "posts": [
     {
       "blogId": "momoip1",
@@ -4135,6 +4135,37 @@
       "status": "live",
       "firstSeenAt": "2026-12-30T00:47:48.106Z",
       "updatedAt": "2026-12-30T00:47:48.106Z",
+      "removedAt": null
+    },
+    {
+      "blogId": "momoip1",
+      "logNo": "224537718859",
+      "title": "LTE·5G·와이파이 IP  차이, 인터넷 연결에 따라 달라지는 이유",
+      "excerpt": "같은 스마트폰을 사용하더라도 LTE, 5G, 와이파이 중 어떤 네트워크에 연결하는냐에 따라 IP 주소가 달라질 수 있습니다. 스마트폰 자체에 하나의 IP주소가 영구적으로 지정되는 것이 아니라 인터넷에 접속하는 네트워크 환경에 따라 주소가 할당되기 때문인데요. 집에서 와이파이를 사용하다가 외출하면서 모바일 데이터로 전환하거나, 카페에서 새로운 와이파이에 연결하면 외부에서 확인되는 IP주소가 달라질 수 있습니다. 다만 네트워크를 전환할 때마다 반드시 새로운 IP주소가 할당되는 것은 아닙니다. 오늘은 LTE, 5G, 와이파이 IP 차이와 스마트폰 IP 변경 원리, 현재 사용 중인 IP주소를 확인하는 방법까지 알아보겠습니다. 스마트폰 IP",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEyMzFfMzQg/MDAxNzk4Njc2ODU2MzAx.v_eq2YhbvaWBvtxSAulsQiZ1S7scf25EsAb-HvQW0u0g.nS-DoRPZVN5vphYJDcA2Hc31Ckc2xtcDjbhWmWHr5Skg.PNG/%BD%BA%B8%B6%C6%AE%C6%F9%C0%B8%B7%CE_%BE%CB%BE%C6%BA%B8%B4%C2_IP_%C2%F7%C0%CC.png?type=w966",
+      "category": "IT/테크",
+      "tags": [
+        "LTE",
+        "5G",
+        "와이파이IP차이",
+        "LTEIP주소",
+        "5GIP주소",
+        "스마트폰",
+        "스마트폰IP변경",
+        "모바일데이터IP",
+        "IP주소확인",
+        "공인IP",
+        "사설IP",
+        "유동IP",
+        "고정IP",
+        "KT고정IP",
+        "모모아이피"
+      ],
+      "publishedAt": "2026-12-31T00:53:40.000Z",
+      "sourceUrl": "https://blog.naver.com/momoip1/224537718859",
+      "status": "live",
+      "firstSeenAt": "2027-01-01T00:47:21.479Z",
+      "updatedAt": "2027-01-01T00:47:21.479Z",
       "removedAt": null
     }
   ]
